@@ -1,0 +1,14 @@
+{
+  "mustReadSlugs": [
+    "htb-273",
+    "htb-277",
+    "htb-201",
+    "htb-238",
+    "htb-294"
+  ],
+  "dailyPublishEnabled": true,
+  "dailyPublishHourHKT": 10,
+  "notionRootPageId": "430305bd73768162ade3dfc9d591ed92",
+  "lastSyncAt": null,
+  "lastAutoPublishAt": null
+}

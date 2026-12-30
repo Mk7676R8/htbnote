@@ -1,0 +1,483 @@
+---
+import '../styles/global.css';
+import { SITE_CONFIG } from '../config/site';
+import {
+  getPublishedPosts,
+  getTopicCounts,
+  getTagCounts,
+  getMustReadPosts,
+  getSaaSPromos,
+  type TocItem,
+} from '../lib/posts';
+import { getTagColorClass } from '../lib/tags';
+import EmailSubscribeCard from '../components/EmailSubscribeCard.astro';
+import SaaSPromoCard from '../components/SaaSPromoCard.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  activeNav?: 'home' | 'note' | 'analysis' | 'article' | 'tags' | 'search';
+  activeTopicSlug?: string;
+  toc?: TocItem[];
+  showPrint?: boolean;
+  showSubscribe?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  ogType?: 'website' | 'article';
+}
+
+const {
+  title,
+  description = SITE_CONFIG.description,
+  canonicalPath = '/',
+  activeNav = 'home',
+  activeTopicSlug = '',
+  toc = [],
+  showPrint = false,
+  showSubscribe = true,
+  jsonLd,
+  ogType = 'website',
+} = Astro.props;
+
+const allPosts = getPublishedPosts();
+const topicCounts = getTopicCounts(allPosts);
+const tagCounts = getTagCounts(allPosts);
+const hotTags = tagCounts.slice(0, 12);
+const mustRead = getMustReadPosts(allPosts);
+const sidebarPromos = getSaaSPromos().filter(
+  (p) => p.enabled && (p.placement === 'sidebar' || p.placement === 'both')
+);
+
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://htbnote.com';
+const canonicalUrl = `${siteUrl}${canonicalPath === '/' ? '' : canonicalPath}`;
+const defaultJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_CONFIG.title,
+  description: SITE_CONFIG.description,
+  url: siteUrl,
+  inLanguage: 'zh-HK',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${siteUrl}/search?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+const ldScripts = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defaultJsonLd];
+---
+
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph / Twitter SEO -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE_CONFIG.title} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="zh_HK" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="alternate" type="application/rss+xml" title={SITE_CONFIG.title} href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    {ldScripts.map((ld) => (
+      <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    ))}
+
+    <script is:inline>
+      (function () {
+        try {
+          const saved = localStorage.getItem('htb-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Sticky Top Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <button
+            id="mobile-menu-toggle"
+            class="icon-btn mobile-menu-btn"
+            type="button"
+            aria-label="開啟目錄選單"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <a href="/" class="brand-link">{SITE_CONFIG.title}</a>
+        </div>
+
+        <div class="header-right">
+          <nav class="main-nav" aria-label="主分類導覽">
+            <a href="/section/note" class={activeNav === 'note' ? 'active' : ''}>筆記</a>
+            <a href="/section/analysis" class={activeNav === 'analysis' ? 'active' : ''}>分析</a>
+            <a href="/section/article" class={activeNav === 'article' ? 'active' : ''}>文章</a>
+            <a href="/tags" class={activeNav === 'tags' ? 'active' : ''}>標籤</a>
+          </nav>
+
+          <form class="header-search" action="/search" method="get" role="search">
+            <svg class="header-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              id="global-search-input"
+              type="search"
+              name="q"
+              placeholder="站內搜尋… (⌘K)"
+              aria-label="站內搜尋"
+              autocomplete="off"
+            />
+          </form>
+
+          <button
+            id="theme-toggle-btn"
+            class="icon-btn"
+            type="button"
+            aria-label="切換深色模式"
+            title="切換深色 / 淺色模式"
+          >
+            <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg id="theme-icon-sun" style="display:none" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+
+          <div class="lang-toggle" role="group" aria-label="語言切換">
+            <button type="button" id="lang-tc" aria-pressed="true">繁體</button>
+            <button type="button" id="lang-sc" aria-pressed="false">简体</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer no-print" aria-hidden="true">
+      <div style="display:flex;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border);font-size:0.9rem;font-weight:500;">
+        <a href="/section/note">筆記</a>
+        <a href="/section/analysis">分析</a>
+        <a href="/section/article">文章</a>
+        <a href="/tags">標籤</a>
+        <a href="/search">搜尋</a>
+      </div>
+      <a href="/" class="sidebar-all-link">
+        <span>全部筆記</span>
+        <span class="sidebar-count tabular-nums">{allPosts.length}</span>
+      </a>
+      <div class="sidebar-topic-list">
+        {topicCounts.map((topic) => (
+          <a
+            href={`/topic/${topic.slug}`}
+            class={`sidebar-topic-link ${activeTopicSlug === topic.slug ? 'active' : ''}`}
+          >
+            <span>{topic.name}</span>
+            <span class="sidebar-count tabular-nums">{topic.count}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- 3-Column Doc Shell -->
+    <div class="doc-shell">
+      <!-- Left Sidebar -->
+      <aside class="left-sidebar">
+        <nav aria-label="知識庫目錄">
+          <a href="/" class="sidebar-all-link">
+            <span>全部筆記</span>
+            <span class="sidebar-count tabular-nums">{allPosts.length}</span>
+          </a>
+          <div class="sidebar-topic-list">
+            {topicCounts.map((topic) => (
+              <a
+                href={`/topic/${topic.slug}`}
+                class={`sidebar-topic-link ${activeTopicSlug === topic.slug ? 'active' : ''}`}
+              >
+                <span>{topic.name}</span>
+                <span class="sidebar-count tabular-nums">{topic.count}</span>
+              </a>
+            ))}
+          </div>
+        </nav>
+      </aside>
+
+      <!-- Center Main Content -->
+      <main class="doc-main">
+        <div class="doc-main-inner">
+          <slot />
+
+          {showSubscribe && <EmailSubscribeCard />}
+
+          <footer class="site-footer">
+            <div>
+              © {SITE_CONFIG.copyrightYear} {SITE_CONFIG.title} · Written by{' '}
+              <a href={SITE_CONFIG.authorUrl} target="_blank" rel="noopener noreferrer" style="font-weight:600;color:var(--foreground);">
+                {SITE_CONFIG.author}
+              </a>
+            </div>
+            <div style="display:flex;gap:14px;">
+              <a href="/tags">全部標籤</a>
+              <a href="/rss.xml">RSS</a>
+            </div>
+          </footer>
+        </div>
+      </main>
+
+      <!-- Right Sidebar -->
+      <aside class="right-sidebar">
+        {toc.length > 0 && (
+          <div class="widget-block">
+            <div class="widget-header">
+              <span>目錄大綱</span>
+            </div>
+            <nav class="toc-list" aria-label="目錄大綱">
+              {toc.map((item) => (
+                <a
+                  href={`#${item.id}`}
+                  class="toc-link"
+                  style={item.depth === 3 ? 'padding-left:10px;font-size:0.74rem;' : ''}
+                >
+                  {item.text}
+                </a>
+              ))}
+            </nav>
+          </div>
+        )}
+
+        <div class="widget-block">
+          <div class="widget-header">
+            <span>隨機抽一篇</span>
+            <button type="button" id="random-pick-btn" class="random-btn">
+              ↻ 抽一篇
+            </button>
+          </div>
+          <select id="random-topic-select" class="random-select" aria-label="抽籤範圍">
+            <option value="">全站隨機</option>
+            {topicCounts.filter((t) => t.count > 0).map((t) => (
+              <option value={t.slug}>{t.name} ({t.count})</option>
+            ))}
+          </select>
+        </div>
+
+        <div class="widget-block">
+          <div class="widget-header">
+            <span>必讀精選</span>
+            <span class="widget-sub">先讀這 5 篇</span>
+          </div>
+          <div class="must-read-list">
+            {mustRead.map((post, idx) => (
+              <a href={`/post/${post.slug}`} class="must-read-item">
+                <span class="must-read-num tabular-nums">{String(idx + 1).padStart(2, '0')}</span>
+                <span>{post.title}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div class="widget-block">
+          <div class="widget-header">
+            <span>熱門標籤</span>
+          </div>
+          <div class="tag-cloud">
+            {hotTags.map((tag) => (
+              <a href={`/tags/${encodeURIComponent(tag.name)}`} class={`tag-pill ${getTagColorClass(tag.name)}`}>
+                <span>{tag.name}</span>
+                <span class="tag-pill-count tabular-nums">{tag.count}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {sidebarPromos.map((promo) => (
+          <div class="widget-block">
+            <SaaSPromoCard promo={promo} compact={true} />
+          </div>
+        ))}
+
+        {showPrint && (
+          <div class="widget-block">
+            <button
+              type="button"
+              onclick="window.print()"
+              class="show-more-btn"
+              style="margin-top:0;"
+            >
+              列印本頁
+            </button>
+          </div>
+        )}
+      </aside>
+    </div>
+
+    <script is:inline>
+      (function () {
+        // Theme toggle
+        const html = document.documentElement;
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const moonIcon = document.getElementById('theme-icon-moon');
+        const sunIcon = document.getElementById('theme-icon-sun');
+
+        function syncThemeIcons() {
+          const isDark = html.classList.contains('dark');
+          if (moonIcon) moonIcon.style.display = isDark ? 'none' : 'block';
+          if (sunIcon) sunIcon.style.display = isDark ? 'block' : 'none';
+        }
+        syncThemeIcons();
+
+        themeBtn?.addEventListener('click', () => {
+          html.classList.toggle('dark');
+          const isDark = html.classList.contains('dark');
+          try { localStorage.setItem('htb-theme', isDark ? 'dark' : 'light'); } catch {}
+          syncThemeIcons();
+        });
+
+        // Mobile drawer
+        const menuBtn = document.getElementById('mobile-menu-toggle');
+        const drawer = document.getElementById('mobile-drawer');
+        menuBtn?.addEventListener('click', () => {
+          const open = drawer?.classList.toggle('open');
+          drawer?.setAttribute('aria-hidden', open ? 'false' : 'true');
+        });
+
+        // Cmd+K / Ctrl+K focus search
+        const searchInput = document.getElementById('global-search-input');
+        document.addEventListener('keydown', (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            searchInput?.focus();
+            searchInput?.select();
+          }
+        });
+
+        // Random picker
+        const randomBtn = document.getElementById('random-pick-btn');
+        const randomSelect = document.getElementById('random-topic-select');
+        let searchIndexCache = null;
+
+        randomBtn?.addEventListener('click', async () => {
+          try {
+            if (!searchIndexCache) {
+              const res = await fetch('/search-index.json');
+              searchIndexCache = await res.json();
+            }
+            const topic = randomSelect?.value || '';
+            const pool = topic
+              ? searchIndexCache.filter((p) => p.topicSlug === topic)
+              : searchIndexCache;
+            if (pool.length > 0) {
+              const pick = pool[Math.floor(Math.random() * pool.length)];
+              window.location.href = `/post/${pick.slug}`;
+            }
+          } catch (err) {
+            console.error('Random pick failed', err);
+          }
+        });
+
+        // Traditional <-> Simplified live converter (lazy-loaded OpenCC)
+        const btnTc = document.getElementById('lang-tc');
+        const btnSc = document.getElementById('lang-sc');
+        let originalTexts = null;
+        let converterPromise = null;
+
+        function getOpenCCConverter() {
+          if (converterPromise) return converterPromise;
+          converterPromise = new Promise((resolve, reject) => {
+            if (window.OpenCC) {
+              resolve(window.OpenCC.Converter({ from: 'hk', to: 'cn' }));
+              return;
+            }
+            const s = document.createElement('script');
+            s.src = 'https://cdn.jsdelivr.net/npm/opencc-js@1.0.5/dist/umd/full.js';
+            s.onload = () => {
+              if (window.OpenCC) resolve(window.OpenCC.Converter({ from: 'hk', to: 'cn' }));
+              else reject(new Error('OpenCC failed to load'));
+            };
+            s.onerror = reject;
+            document.head.appendChild(s);
+          });
+          return converterPromise;
+        }
+
+        function collectTextNodes() {
+          const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+            acceptNode(node) {
+              const parent = node.parentElement;
+              if (!parent) return NodeFilter.FILTER_REJECT;
+              if (['SCRIPT', 'STYLE', 'CODE', 'PRE', 'TEXTAREA', 'INPUT'].includes(parent.tagName)) {
+                return NodeFilter.FILTER_REJECT;
+              }
+              if (parent.closest('.lang-toggle')) return NodeFilter.FILTER_REJECT;
+              return node.nodeValue && node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+            },
+          });
+          const list = [];
+          let n;
+          while ((n = walker.nextNode())) list.push(n);
+          return list;
+        }
+
+        async function setLang(lang) {
+          btnTc?.setAttribute('aria-pressed', lang === 'tc' ? 'true' : 'false');
+          btnSc?.setAttribute('aria-pressed', lang === 'sc' ? 'true' : 'false');
+          try { localStorage.setItem('htb-lang', lang); } catch {}
+
+          if (lang === 'sc') {
+            try {
+              const convert = await getOpenCCConverter();
+              if (!originalTexts) {
+                originalTexts = new Map();
+                for (const node of collectTextNodes()) {
+                  originalTexts.set(node, node.nodeValue);
+                }
+              }
+              for (const [node, orig] of originalTexts.entries()) {
+                if (node.isConnected) node.nodeValue = convert(orig);
+              }
+            } catch (e) {
+              console.warn('Simplified Chinese converter unavailable', e);
+            }
+          } else if (originalTexts) {
+            for (const [node, orig] of originalTexts.entries()) {
+              if (node.isConnected) node.nodeValue = orig;
+            }
+          }
+        }
+
+        btnTc?.addEventListener('click', () => setLang('tc'));
+        btnSc?.addEventListener('click', () => setLang('sc'));
+
+        try {
+          if (localStorage.getItem('htb-lang') === 'sc') {
+            setLang('sc');
+          }
+        } catch {}
+      })();
+    </script>
+  </body>
+</html>

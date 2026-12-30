@@ -1,0 +1,576 @@
+---
+import '../styles/global.css';
+import { SITE_CONFIG } from '../config/site';
+---
+
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>CMS 後台管理｜{SITE_CONFIG.title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .cms-wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+      .cms-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 18px; }
+      .cms-stat-card { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; background: var(--card); }
+      .cms-stat-label { font-size: 0.76rem; color: var(--muted-foreground); }
+      .cms-stat-val { font-size: 1.55rem; font-weight: 700; margin-top: 4px; font-family: var(--font-mono); }
+      .cms-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .btn-outline { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 13px; border-radius: 6px; border: 1px solid var(--border); background: var(--background); color: var(--foreground); font-size: 0.82rem; font-weight: 500; cursor: pointer; }
+      .btn-outline:hover { background: var(--muted); }
+      .btn-sm { height: 28px; padding: 0 9px; font-size: 0.75rem; }
+      .cms-toast { margin-top: 14px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--muted); font-size: 0.84rem; display: none; }
+      .cms-badge { display: inline-block; padding: 2px 7px; border-radius: 5px; font-size: 0.72rem; font-weight: 500; }
+      .badge-queued { background: #faf4e6; color: #7c5618; border: 1px solid #efe1c4; }
+      .badge-published { background: #eaf5f2; color: #246355; border: 1px solid #cfe8e0; }
+      .badge-draft { background: #f4f3ef; color: #4a4842; border: 1px solid #e3e2dc; }
+      .promo-item { border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-bottom: 10px; background: var(--card); }
+      .cms-input { width: 100%; height: 34px; padding: 0 10px; border-radius: 6px; border: 1px solid var(--input); background: var(--background); font-size: 0.84rem; }
+      .cms-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      @media (max-width: 640px) { .cms-grid-2 { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <a href="/" class="brand-link">{SITE_CONFIG.title}</a>
+          <span style="font-size:0.78rem;color:var(--muted-foreground);">/ Notion CMS 後台</span>
+        </div>
+        <div class="header-right">
+          <a href="/" class="btn-outline btn-sm">返回前台 ↗</a>
+          <button id="cms-logout-btn" class="btn-outline btn-sm" style="display:none;" type="button">登出</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="cms-wrap">
+      <!-- Login View -->
+      <section id="cms-login-view" style="max-width:400px;margin:64px auto;border:1px solid var(--border);border-radius:12px;padding:24px;background:var(--card);">
+        <h1 style="margin:0;font-size:1.25rem;font-weight:700;">HTBnote CMS 登入</h1>
+        <p style="margin:6px 0 16px;font-size:0.84rem;color:var(--muted-foreground);">
+          管理 Notion 同步、未上架文章每日排程（HKT 10:00）及 SaaS 產品推廣位。
+        </p>
+        <form id="cms-login-form" style="display:flex;flex-direction:column;gap:10px;">
+          <input id="cms-password-input" type="password" required placeholder="輸入 ADMIN_PASSWORD…" class="cms-input" />
+          <button type="submit" class="btn-primary">登入後台</button>
+        </form>
+        <div id="cms-login-err" style="margin-top:10px;font-size:0.8rem;color:var(--destructive);display:none;"></div>
+      </section>
+
+      <!-- Dashboard View -->
+      <section id="cms-app-view" style="display:none;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+          <div>
+            <h1 style="margin:0;font-size:1.5rem;font-weight:700;">Notion 同步與排程 CMS</h1>
+            <p style="margin:4px 0 0;font-size:0.84rem;color:var(--muted-foreground);">
+              每日香港時間 10:00 自動從 Notion 同步並上架排程佇列最前 1 篇文章。
+            </p>
+          </div>
+          <div class="cms-actions" style="margin-top:0;">
+            <button type="button" id="btn-sync-notion" class="btn-primary">↻ 立即同步 Notion</button>
+            <button type="button" id="btn-publish-next" class="btn-outline">🚀 立即上架第 1 篇</button>
+            <button type="button" id="btn-toggle-daily" class="btn-outline">⏸ 暫停每日排程</button>
+            <button type="button" id="btn-refresh" class="btn-outline">重新整理</button>
+          </div>
+        </div>
+
+        <div id="cms-toast" class="cms-toast"></div>
+
+        <div class="cms-stats">
+          <div class="cms-stat-card">
+            <div class="cms-stat-label">已上架文章</div>
+            <div class="cms-stat-val" id="stat-published">-</div>
+          </div>
+          <div class="cms-stat-card">
+            <div class="cms-stat-label">待上架排程（1 篇／日）</div>
+            <div class="cms-stat-val" id="stat-queued">-</div>
+          </div>
+          <div class="cms-stat-card">
+            <div class="cms-stat-label">草稿 / 暫停</div>
+            <div class="cms-stat-val" id="stat-draft">-</div>
+          </div>
+          <div class="cms-stat-card">
+            <div class="cms-stat-label">最後 Notion 同步</div>
+            <div class="cms-stat-val" id="stat-sync" style="font-size:0.9rem;margin-top:10px;">-</div>
+          </div>
+        </div>
+
+        <div class="section-tabs" style="margin-top:24px;">
+          <button type="button" class="section-tab-btn active" data-cms-tab="queued">待上架排程佇列</button>
+          <button type="button" class="section-tab-btn" data-cms-tab="published">已上架文章</button>
+          <button type="button" class="section-tab-btn" data-cms-tab="promos">SaaS 產品推廣位 (SEO)</button>
+          <button type="button" class="section-tab-btn" data-cms-tab="settings">Notion 與排程設定</button>
+        </div>
+
+        <!-- Tab 1: Queued -->
+        <div id="tab-queued" style="margin-top:16px;">
+          <input id="filter-queued" type="search" placeholder="篩選待上架文章標題或分類…" class="cms-input" style="max-width:340px;margin-bottom:12px;" />
+          <div class="post-table-wrap">
+            <table class="post-table">
+              <thead>
+                <tr>
+                  <th style="width:68px;">順序</th>
+                  <th style="width:110px;">預計上架日</th>
+                  <th>標題</th>
+                  <th style="width:120px;">分類</th>
+                  <th style="width:210px;">操作</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-queued"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Published -->
+        <div id="tab-published" style="display:none;margin-top:16px;">
+          <input id="filter-published" type="search" placeholder="篩選已上架文章…" class="cms-input" style="max-width:340px;margin-bottom:12px;" />
+          <div class="post-table-wrap">
+            <table class="post-table">
+              <thead>
+                <tr>
+                  <th>標題</th>
+                  <th style="width:120px;">分類</th>
+                  <th style="width:100px;">上架日期</th>
+                  <th style="width:160px;">操作</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-published"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 3: SaaS Promos -->
+        <div id="tab-promos" style="display:none;margin-top:16px;">
+          <p style="font-size:0.84rem;color:var(--muted-foreground);margin-top:0;">
+            設定日後要透過本知識庫 SEO 推廣的 SaaS 產品卡片，可指定顯示在全部文章或特定主題／標籤。
+          </p>
+          <div id="promos-list"></div>
+          <div style="display:flex;gap:8px;margin-top:12px;">
+            <button type="button" id="btn-add-promo" class="btn-outline">＋ 新增 SaaS 推廣卡片</button>
+            <button type="button" id="btn-save-promos" class="btn-primary">儲存推廣設定</button>
+          </div>
+        </div>
+
+        <!-- Tab 4: Settings -->
+        <div id="tab-settings" style="display:none;margin-top:16px;max-width:600px;">
+          <div class="promo-item">
+            <label style="display:block;font-size:0.82rem;font-weight:600;margin-bottom:6px;">Notion 根頁面 ID</label>
+            <input id="cfg-notion-id" class="cms-input" />
+            <label style="display:block;font-size:0.82rem;font-weight:600;margin:14px 0 6px;">必讀精選（5 篇 slug，以逗號分隔）</label>
+            <input id="cfg-must-read" class="cms-input" />
+            <button type="button" id="btn-save-config" class="btn-primary" style="margin-top:14px;">儲存設定</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script is:inline>
+      (function () {
+        let adminPassword = sessionStorage.getItem('htb-cms-pw') || '';
+        let state = { posts: [], config: {}, promos: [] };
+
+        const loginView = document.getElementById('cms-login-view');
+        const appView = document.getElementById('cms-app-view');
+        const logoutBtn = document.getElementById('cms-logout-btn');
+        const toastEl = document.getElementById('cms-toast');
+
+        function showToast(msg, isError = false) {
+          if (!toastEl) return;
+          toastEl.style.display = 'block';
+          toastEl.style.borderColor = isError ? 'var(--destructive)' : 'var(--border)';
+          toastEl.textContent = msg;
+        }
+
+        function escapeHtml(s) {
+          return String(s || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+        }
+
+        function addDaysHKT(days) {
+          const d = new Date(Date.now() + 8 * 3600 * 1000 + days * 86400 * 1000);
+          return d.toISOString().slice(0, 10);
+        }
+
+        async function apiFetch(url, options = {}) {
+          const res = await fetch(url, {
+            ...options,
+            headers: {
+              'Content-Type': 'application/json',
+              'X-Admin-Password': adminPassword,
+              ...(options.headers || {}),
+            },
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+          return data;
+        }
+
+        async function loadState() {
+          const data = await apiFetch('/api/admin/state');
+          state = data;
+          renderAll();
+        }
+
+        function renderAll() {
+          const published = state.posts.filter((p) => p.status === 'published');
+          const queued = state.posts
+            .filter((p) => p.status === 'queued')
+            .sort((a, b) => (a.scheduledOrder || 9999) - (b.scheduledOrder || 9999));
+          const draft = state.posts.filter((p) => p.status === 'draft');
+
+          document.getElementById('stat-published').textContent = String(published.length);
+          document.getElementById('stat-queued').textContent = String(queued.length);
+          document.getElementById('stat-draft').textContent = String(draft.length);
+          document.getElementById('stat-sync').textContent = state.config.lastSyncAt
+            ? new Date(state.config.lastSyncAt).toLocaleString('zh-HK')
+            : '尚未同步';
+
+          const toggleBtn = document.getElementById('btn-toggle-daily');
+          if (toggleBtn) {
+            const enabled = state.config.dailyPublishEnabled !== false;
+            toggleBtn.textContent = enabled ? '⏸ 暫停每日排程' : '▶ 啟用每日排程';
+          }
+
+          renderQueued(queued);
+          renderPublished(published);
+          renderPromos();
+
+          const notionInput = document.getElementById('cfg-notion-id');
+          const mustReadInput = document.getElementById('cfg-must-read');
+          if (notionInput) notionInput.value = state.config.notionRootPageId || '';
+          if (mustReadInput) mustReadInput.value = (state.config.mustReadSlugs || []).join(', ');
+        }
+
+        function renderQueued(queued) {
+          const q = (document.getElementById('filter-queued')?.value || '').trim().toLowerCase();
+          const list = q
+            ? queued.filter((p) => `${p.title} ${p.topic} ${p.slug}`.toLowerCase().includes(q))
+            : queued;
+          const tbody = document.getElementById('tbody-queued');
+          if (!tbody) return;
+          if (list.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--muted-foreground);padding:24px;">目前沒有待上架的排程文章。</td></tr>';
+            return;
+          }
+          tbody.innerHTML = list
+            .map(
+              (p, idx) => `
+              <tr>
+                <td class="font-mono tabular-nums">#${idx + 1}</td>
+                <td class="font-mono tabular-nums post-meta-cell">${addDaysHKT(idx + 1)}</td>
+                <td style="font-weight:500;">${escapeHtml(p.title)}</td>
+                <td class="post-meta-cell">${escapeHtml(p.topic)}</td>
+                <td style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button type="button" class="btn-outline btn-sm" data-act="top" data-slug="${escapeHtml(p.slug)}">置頂</button>
+                  <button type="button" class="btn-primary btn-sm" data-act="publish" data-slug="${escapeHtml(p.slug)}">立即上架</button>
+                  <button type="button" class="btn-outline btn-sm" data-act="draft" data-slug="${escapeHtml(p.slug)}">暫停</button>
+                </td>
+              </tr>
+            `
+            )
+            .join('');
+        }
+
+        function renderPublished(published) {
+          const q = (document.getElementById('filter-published')?.value || '').trim().toLowerCase();
+          const list = q
+            ? published.filter((p) => `${p.title} ${p.topic} ${p.slug}`.toLowerCase().includes(q))
+            : published;
+          const tbody = document.getElementById('tbody-published');
+          if (!tbody) return;
+          tbody.innerHTML = list
+            .slice(0, 150)
+            .map(
+              (p) => `
+              <tr>
+                <td><a href="/post/${encodeURIComponent(p.slug)}" target="_blank" style="font-weight:500;">${escapeHtml(p.title)} ↗</a></td>
+                <td class="post-meta-cell">${escapeHtml(p.topic)}</td>
+                <td class="font-mono post-meta-cell">${escapeHtml(p.publishedAt)}</td>
+                <td>
+                  <button type="button" class="btn-outline btn-sm" data-act="requeue" data-slug="${escapeHtml(p.slug)}">移回排程</button>
+                </td>
+              </tr>
+            `
+            )
+            .join('');
+        }
+
+        function renderPromos() {
+          const container = document.getElementById('promos-list');
+          if (!container) return;
+          if (!state.promos.length) {
+            container.innerHTML = '<div style="padding:18px;border:1px dashed var(--border);border-radius:8px;font-size:0.84rem;color:var(--muted-foreground);">尚未設定任何 SaaS 產品推廣位。點擊下方按鈕新增，即可自動插入文章底部或側欄引流。</div>';
+            return;
+          }
+          container.innerHTML = state.promos
+            .map(
+              (p, i) => `
+              <div class="promo-item" data-promo-idx="${i}">
+                <div class="cms-grid-2">
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">產品名稱 / 標題</label>
+                    <input class="cms-input" data-pf="title" value="${escapeHtml(p.title)}" />
+                  </div>
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">小標籤（例：推薦工具）</label>
+                    <input class="cms-input" data-pf="badge" value="${escapeHtml(p.badge)}" />
+                  </div>
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">推廣網址 URL</label>
+                    <input class="cms-input" data-pf="ctaUrl" value="${escapeHtml(p.ctaUrl)}" />
+                  </div>
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">按鈕文字</label>
+                    <input class="cms-input" data-pf="ctaText" value="${escapeHtml(p.ctaText || '免費試用')}" />
+                  </div>
+                </div>
+                <div style="margin-top:8px;">
+                  <label style="font-size:0.74rem;color:var(--muted-foreground);">簡介文案</label>
+                  <input class="cms-input" data-pf="description" value="${escapeHtml(p.description)}" />
+                </div>
+                <div class="cms-grid-2" style="margin-top:8px;">
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">限定主題 Slug（留空＝全站顯示，逗號分隔）</label>
+                    <input class="cms-input" data-pf="targetTopics" value="${escapeHtml((p.targetTopics || []).join(', '))}" />
+                  </div>
+                  <div>
+                    <label style="font-size:0.74rem;color:var(--muted-foreground);">顯示位置</label>
+                    <select class="cms-input" data-pf="placement">
+                      <option value="inline-bottom" ${p.placement === 'inline-bottom' ? 'selected' : ''}>文章底部</option>
+                      <option value="sidebar" ${p.placement === 'sidebar' ? 'selected' : ''}>右側欄</option>
+                      <option value="both" ${p.placement === 'both' ? 'selected' : ''}>文章底部 + 右側欄</option>
+                    </select>
+                  </div>
+                </div>
+                <div style="margin-top:10px;display:flex;align-items:center;justify-content:space-between;">
+                  <label style="font-size:0.8rem;display:flex;align-items:center;gap:6px;">
+                    <input type="checkbox" data-pf="enabled" ${p.enabled ? 'checked' : ''} /> 啟用推廣
+                  </label>
+                  <button type="button" class="btn-outline btn-sm" data-remove-promo="${i}">刪除</button>
+                </div>
+              </div>
+            `
+            )
+            .join('');
+        }
+
+        // Event delegation for table buttons
+        document.body.addEventListener('click', async (e) => {
+          const btn = e.target.closest('[data-act]');
+          if (btn) {
+            const act = btn.getAttribute('data-act');
+            const slug = btn.getAttribute('data-slug');
+            try {
+              if (act === 'publish') {
+                const res = await apiFetch('/api/admin/action', {
+                  method: 'POST',
+                  body: JSON.stringify({ action: 'publish_slug', slug }),
+                });
+                showToast(res.message);
+              } else if (act === 'top') {
+                const res = await apiFetch('/api/admin/action', {
+                  method: 'POST',
+                  body: JSON.stringify({ action: 'update_post', slug, scheduledOrder: 0 }),
+                });
+                showToast(res.message);
+                await loadState();
+              } else if (act === 'draft') {
+                const res = await apiFetch('/api/admin/action', {
+                  method: 'POST',
+                  body: JSON.stringify({ action: 'update_post', slug, status: 'draft' }),
+                });
+                showToast(res.message);
+                await loadState();
+              } else if (act === 'requeue') {
+                const res = await apiFetch('/api/admin/action', {
+                  method: 'POST',
+                  body: JSON.stringify({ action: 'update_post', slug, status: 'queued', scheduledOrder: 500 }),
+                });
+                showToast(res.message);
+                await loadState();
+              }
+            } catch (err) {
+              showToast(err.message, true);
+            }
+          }
+
+          const rmBtn = e.target.closest('[data-remove-promo]');
+          if (rmBtn) {
+            const idx = Number(rmBtn.getAttribute('data-remove-promo'));
+            state.promos.splice(idx, 1);
+            renderPromos();
+          }
+        });
+
+        // Tabs
+        document.querySelectorAll('[data-cms-tab]').forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const name = tab.getAttribute('data-cms-tab');
+            document.querySelectorAll('[data-cms-tab]').forEach((t) => t.classList.toggle('active', t === tab));
+            ['queued', 'published', 'promos', 'settings'].forEach((id) => {
+              const el = document.getElementById(`tab-${id}`);
+              if (el) el.style.display = id === name ? 'block' : 'none';
+            });
+          });
+        });
+
+        // Top actions
+        document.getElementById('btn-sync-notion')?.addEventListener('click', async () => {
+          try {
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({ action: 'trigger_sync' }),
+            });
+            showToast(res.message);
+          } catch (err) {
+            showToast(err.message, true);
+          }
+        });
+
+        document.getElementById('btn-publish-next')?.addEventListener('click', async () => {
+          try {
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({ action: 'publish_next' }),
+            });
+            showToast(res.message);
+          } catch (err) {
+            showToast(err.message, true);
+          }
+        });
+
+        document.getElementById('btn-toggle-daily')?.addEventListener('click', async () => {
+          try {
+            const nextVal = state.config.dailyPublishEnabled === false;
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({ action: 'update_config', config: { dailyPublishEnabled: nextVal } }),
+            });
+            state.config = res.config;
+            renderAll();
+            showToast(nextVal ? '已啟用每日 10:00 HKT 自動上架。' : '已暫停每日自動上架。');
+          } catch (err) {
+            showToast(err.message, true);
+          }
+        });
+
+        document.getElementById('btn-refresh')?.addEventListener('click', () => loadState());
+        document.getElementById('filter-queued')?.addEventListener('input', () => renderAll());
+        document.getElementById('filter-published')?.addEventListener('input', () => renderAll());
+
+        document.getElementById('btn-add-promo')?.addEventListener('click', () => {
+          state.promos.push({
+            id: `promo-${Date.now()}`,
+            enabled: true,
+            badge: '推薦工具',
+            title: '我的 SaaS 產品',
+            description: '用 AI 自動化你的工作流程，立即免費體驗。',
+            ctaText: '立即體驗',
+            ctaUrl: 'https://',
+            targetTopics: [],
+            targetTags: [],
+            placement: 'inline-bottom',
+          });
+          renderPromos();
+        });
+
+        document.getElementById('btn-save-promos')?.addEventListener('click', async () => {
+          const cards = document.querySelectorAll('[data-promo-idx]');
+          const updated = Array.from(cards).map((card, i) => ({
+            id: state.promos[i]?.id || `promo-${i}`,
+            title: card.querySelector('[data-pf="title"]').value.trim(),
+            badge: card.querySelector('[data-pf="badge"]').value.trim(),
+            ctaUrl: card.querySelector('[data-pf="ctaUrl"]').value.trim(),
+            ctaText: card.querySelector('[data-pf="ctaText"]').value.trim(),
+            description: card.querySelector('[data-pf="description"]').value.trim(),
+            targetTopics: card
+              .querySelector('[data-pf="targetTopics"]')
+              .value.split(/[,，]/)
+              .map((s) => s.trim())
+              .filter(Boolean),
+            targetTags: [],
+            placement: card.querySelector('[data-pf="placement"]').value,
+            enabled: card.querySelector('[data-pf="enabled"]').checked,
+          }));
+          try {
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({ action: 'save_promos', promos: updated }),
+            });
+            state.promos = res.promos;
+            showToast(res.message);
+          } catch (err) {
+            showToast(err.message, true);
+          }
+        });
+
+        document.getElementById('btn-save-config')?.addEventListener('click', async () => {
+          const notionRootPageId = document.getElementById('cfg-notion-id').value.trim();
+          const mustReadSlugs = document
+            .getElementById('cfg-must-read')
+            .value.split(/[,，]/)
+            .map((s) => s.trim())
+            .filter(Boolean);
+          try {
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({ action: 'update_config', config: { notionRootPageId, mustReadSlugs } }),
+            });
+            state.config = res.config;
+            showToast(res.message);
+          } catch (err) {
+            showToast(err.message, true);
+          }
+        });
+
+        // Login flow
+        async function tryLogin(pw) {
+          adminPassword = pw;
+          await loadState();
+          sessionStorage.setItem('htb-cms-pw', pw);
+          loginView.style.display = 'none';
+          appView.style.display = 'block';
+          logoutBtn.style.display = 'inline-flex';
+        }
+
+        document.getElementById('cms-login-form')?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const pw = document.getElementById('cms-password-input').value;
+          const errEl = document.getElementById('cms-login-err');
+          errEl.style.display = 'none';
+          try {
+            await tryLogin(pw);
+          } catch (err) {
+            errEl.style.display = 'block';
+            errEl.textContent = err.message;
+          }
+        });
+
+        logoutBtn?.addEventListener('click', () => {
+          sessionStorage.removeItem('htb-cms-pw');
+          adminPassword = '';
+          appView.style.display = 'none';
+          loginView.style.display = 'block';
+          logoutBtn.style.display = 'none';
+        });
+
+        if (adminPassword) {
+          tryLogin(adminPassword).catch(() => {
+            sessionStorage.removeItem('htb-cms-pw');
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

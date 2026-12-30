@@ -1,0 +1,128 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import { SECTIONS, SITE_CONFIG, TOPICS, TOPIC_BY_SLUG } from '../../config/site';
+import { getPublishedPosts, getTopicCounts } from '../../lib/posts';
+import { getTagColorClass } from '../../lib/tags';
+
+export function getStaticPaths() {
+  const posts = getPublishedPosts();
+  const topicCounts = getTopicCounts(posts);
+  const slugs = new Set([...TOPICS.map((t) => t.slug), ...topicCounts.map((t) => t.slug)]);
+  return Array.from(slugs).map((topic) => ({
+    params: { topic },
+  }));
+}
+
+const topicSlug = Astro.params.topic!;
+const allPosts = getPublishedPosts();
+const topicPosts = allPosts.filter((p) => p.topicSlug === topicSlug);
+const topicCfg = TOPIC_BY_SLUG.get(topicSlug);
+const topicName = topicCfg?.name || topicPosts[0]?.topic || topicSlug;
+const sectionKey = topicCfg?.section || topicPosts[0]?.section || 'note';
+const sectionCfg = SECTIONS[sectionKey];
+
+const tagMap = new Map<string, number>();
+for (const p of topicPosts) {
+  for (const tag of p.tags) {
+    tagMap.set(tag, (tagMap.get(tag) || 0) + 1);
+  }
+}
+const topicTags = Array.from(tagMap.entries())
+  .map(([name, count]) => ({ name, count }))
+  .sort((a, b) => b.count - a.count);
+---
+
+<DocLayout
+  title={`${topicName}｜${SITE_CONFIG.title}`}
+  description={`${topicName} 主題下的精選筆記、拆解與實戰整理，共 ${topicPosts.length} 篇。`}
+  canonicalPath={`/topic/${topicSlug}`}
+  activeNav={sectionKey}
+  activeTopicSlug={topicSlug}
+>
+  <nav class="breadcrumbs" aria-label="麵包屑導覽">
+    <a href="/">知識庫首頁</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href={`/section/${sectionKey}`}>{sectionCfg.label}</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>{topicName}</span>
+  </nav>
+
+  <header>
+    <h1 class="page-h1">
+      {topicName}
+      <span class="page-h1-count tabular-nums">({topicPosts.length})</span>
+    </h1>
+    <p class="page-subtitle">
+      共收錄 {topicPosts.length} 篇關於「{topicName}」的結構化筆記與分析。
+    </p>
+  </header>
+
+  {topicTags.length > 0 && (
+    <div class="tag-cloud" style="margin-top:16px;" role="group" aria-label="標籤篩選">
+      <button type="button" class="tag-pill tag-neutral" data-tag-filter="all" style="cursor:pointer;font-weight:600;">
+        全部 <span class="tag-pill-count tabular-nums">{topicPosts.length}</span>
+      </button>
+      {topicTags.map((t) => (
+        <button
+          type="button"
+          class={`tag-pill ${getTagColorClass(t.name)}`}
+          data-tag-filter={t.name}
+          style="cursor:pointer;"
+        >
+          {t.name} <span class="tag-pill-count tabular-nums">{t.count}</span>
+        </button>
+      ))}
+    </div>
+  )}
+
+  <div class="post-table-wrap" style="margin-top:16px;">
+    <table class="post-table">
+      <thead>
+        <tr>
+          <th>標題</th>
+          <th style="width:90px;">閱讀</th>
+          <th style="width:62px;">形式</th>
+          <th style="width:190px;">標籤</th>
+        </tr>
+      </thead>
+      <tbody id="topic-post-tbody">
+        {topicPosts.map((post) => (
+          <tr data-tags={post.tags.join('|')}>
+            <td>
+              <a href={`/post/${post.slug}`} class="post-title-cell">
+                <span class="post-dot" aria-hidden="true"></span>
+                <span>{post.title}</span>
+              </a>
+            </td>
+            <td class="post-meta-cell tabular-nums">約 {post.readingTime} 分鐘</td>
+            <td class="post-meta-cell">{post.sectionLabel}</td>
+            <td class="post-tags-cell">
+              {post.tags.slice(0, 3).map((tag, i) => (
+                <>
+                  {i > 0 && '、'}
+                  <a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a>
+                </>
+              ))}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const btns = document.querySelectorAll('[data-tag-filter]');
+      const rows = document.querySelectorAll('#topic-post-tbody tr');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tag-filter');
+          rows.forEach((row) => {
+            const tags = (row.getAttribute('data-tags') || '').split('|');
+            row.style.display = target === 'all' || tags.includes(target) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</DocLayout>

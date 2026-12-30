@@ -1,0 +1,71 @@
+name: Notion Sync & Daily Auto-Publish
+
+on:
+  schedule:
+    # Daily at 02:00 UTC = 10:00 HKT (Hong Kong Time)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Action to run'
+        required: true
+        default: 'sync-and-publish'
+        type: choice
+        options:
+          - sync-and-publish
+          - sync-only
+          - publish-only
+      target_slug:
+        description: 'Optional: publish a specific slug immediately'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync articles from Notion
+        if: ${{ github.event.inputs.mode != 'publish-only' }}
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_ROOT_PAGE_ID: ${{ vars.NOTION_ROOT_PAGE_ID || '430305bd73768162ade3dfc9d591ed92' }}
+        run: npm run sync:notion
+
+      - name: Publish next queued article (1 per day)
+        if: ${{ github.event.inputs.mode != 'sync-only' }}
+        run: |
+          if [ -n "${{ github.event.inputs.target_slug }}" ]; then
+            node scripts/publish-daily.mjs --slug "${{ github.event.inputs.target_slug }}"
+          else
+            npm run publish:daily
+          fi
+
+      - name: Verify Astro build
+        run: npm run build
+
+      - name: Commit and push updates (triggers Cloudflare Pages deploy)
+        run: |
+          git config user.name "htbnote-bot"
+          git config user.email "htbnote-bot@users.noreply.github.com"
+          git add content/ data/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(cms): sync Notion & daily auto-publish"
+            git push
+          fi

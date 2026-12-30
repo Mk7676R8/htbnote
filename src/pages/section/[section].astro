@@ -1,0 +1,111 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import { SECTIONS, SITE_CONFIG, type SectionKey } from '../../config/site';
+import { getPublishedPosts } from '../../lib/posts';
+
+export function getStaticPaths() {
+  return (['note', 'analysis', 'article'] as SectionKey[]).map((section) => ({
+    params: { section },
+  }));
+}
+
+const sectionKey = Astro.params.section as SectionKey;
+const sectionCfg = SECTIONS[sectionKey];
+const allPosts = getPublishedPosts();
+const sectionPosts = allPosts.filter((p) => p.section === sectionKey);
+
+const topicMap = new Map<string, { slug: string; name: string; count: number }>();
+for (const p of sectionPosts) {
+  const existing = topicMap.get(p.topicSlug);
+  if (existing) existing.count += 1;
+  else topicMap.set(p.topicSlug, { slug: p.topicSlug, name: p.topic, count: 1 });
+}
+const sectionTopics = Array.from(topicMap.values());
+---
+
+<DocLayout
+  title={`${sectionCfg.label}｜${SITE_CONFIG.title}`}
+  description={sectionCfg.description}
+  canonicalPath={`/section/${sectionKey}`}
+  activeNav={sectionKey}
+>
+  <nav class="breadcrumbs" aria-label="麵包屑導覽">
+    <a href="/">知識庫首頁</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>{sectionCfg.label}</span>
+  </nav>
+
+  <header>
+    <h1 class="page-h1">
+      {sectionCfg.label}
+      <span class="page-h1-count tabular-nums">({sectionPosts.length})</span>
+    </h1>
+    <p class="page-subtitle">{sectionCfg.description}</p>
+  </header>
+
+  <!-- Topic Filter Row -->
+  <div class="section-tabs" role="tablist" aria-label="主題篩選">
+    <button type="button" class="section-tab-btn active" data-topic-filter="all">
+      全部主題 <span class="tab-count tabular-nums">({sectionPosts.length})</span>
+    </button>
+    {sectionTopics.map((t) => (
+      <button type="button" class="section-tab-btn" data-topic-filter={t.slug}>
+        {t.name} <span class="tab-count tabular-nums">({t.count})</span>
+      </button>
+    ))}
+  </div>
+
+  <div class="post-table-wrap" style="margin-top:14px;">
+    <table class="post-table">
+      <thead>
+        <tr>
+          <th>標題</th>
+          <th style="width:124px;">分類</th>
+          <th style="width:62px;">形式</th>
+          <th style="width:190px;">標籤</th>
+        </tr>
+      </thead>
+      <tbody id="section-post-tbody">
+        {sectionPosts.map((post) => (
+          <tr data-topic-slug={post.topicSlug}>
+            <td>
+              <a href={`/post/${post.slug}`} class="post-title-cell">
+                <span class="post-dot" aria-hidden="true"></span>
+                <span>{post.title}</span>
+              </a>
+            </td>
+            <td class="post-meta-cell">
+              <a href={`/topic/${post.topicSlug}`}>{post.topic}</a>
+            </td>
+            <td class="post-meta-cell">{post.sectionLabel}</td>
+            <td class="post-tags-cell">
+              {post.tags.slice(0, 3).map((tag, i) => (
+                <>
+                  {i > 0 && '、'}
+                  <a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a>
+                </>
+              ))}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const btns = document.querySelectorAll('[data-topic-filter]');
+      const rows = document.querySelectorAll('#section-post-tbody tr');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-topic-filter');
+          btns.forEach((b) => b.classList.toggle('active', b === btn));
+          rows.forEach((row) => {
+            const slug = row.getAttribute('data-topic-slug');
+            row.style.display = target === 'all' || slug === target ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</DocLayout>

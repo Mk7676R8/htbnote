@@ -1,0 +1,43 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import { SITE_CONFIG } from '../../config/site';
+import { getPublishedPosts, getTagCounts } from '../../lib/posts';
+import { getTagColorClass } from '../../lib/tags';
+
+const posts = getPublishedPosts();
+const tags = getTagCounts(posts);
+---
+
+<DocLayout
+  title={`全部標籤索引｜${SITE_CONFIG.title}`}
+  description={`瀏覽 ${SITE_CONFIG.title} 的全部 ${tags.length} 個主題標籤，快速篩選 AI、系統架構、產品拆解與增長筆記。`}
+  canonicalPath="/tags"
+  activeNav="tags"
+>
+  <nav class="breadcrumbs" aria-label="麵包屑導覽">
+    <a href="/">知識庫首頁</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>標籤總覽</span>
+  </nav>
+
+  <header>
+    <h1 class="page-h1">
+      全部標籤索引
+      <span class="page-h1-count tabular-nums">({tags.length})</span>
+    </h1>
+    <p class="page-subtitle">點擊任一標籤，即可篩選相關筆記、分析與文章。</p>
+  </header>
+
+  <div class="tag-cloud" style="margin-top:20px;">
+    {tags.map((tag) => (
+      <a href={`/tags/${encodeURIComponent(tag.name)}`} class={`tag-pill ${getTagColorClass(tag.name)}`}>
+        <span>{tag.name}</span>
+        <span class="tag-pill-count tabular-nums">{tag.count}</span>
+      </a>
+    ))}
+  </div>
+
+  <p style="margin-top:28px;padding-top:18px;border-top:1px solid var(--border);font-size:0.84rem;color:var(--muted-foreground);">
+    點選上方任意標籤，或使用右側 Tag Cloud，即可直接列出對應筆記。
+  </p>
+</DocLayout>

@@ -1,0 +1,36 @@
+{
+  "source": "Artificial Analysis",
+  "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+  "updatedAtHKT": "30/12 21:51 HKT",
+  "maxScore": 70,
+  "models": [
+    {
+      "company": "Anthropic",
+      "product": "Claude",
+      "model": "Claude Opus 5.6 (Max)",
+      "score": 65.2,
+      "color": "#d97757"
+    },
+    {
+      "company": "OpenAI",
+      "product": "ChatGPT",
+      "model": "GPT-6.3 Astra (Max)",
+      "score": 61.5,
+      "color": "#10a37f"
+    },
+    {
+      "company": "Google",
+      "product": "Gemini",
+      "model": "Gemini 4 Neon (Xhigh)",
+      "score": 59.4,
+      "color": "#4285f4"
+    },
+    {
+      "company": "Meta",
+      "product": "Muse",
+      "model": "Muse Wonder Full (Max)",
+      "score": 46.5,
+      "color": "#0866ff"
+    }
+  ]
+}

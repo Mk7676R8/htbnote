@@ -1,0 +1,144 @@
+---
+import DocLayout from '../layouts/DocLayout.astro';
+import { SITE_CONFIG } from '../config/site';
+---
+
+<DocLayout
+  title={`站內搜尋｜${SITE_CONFIG.title}`}
+  description={`搜尋 ${SITE_CONFIG.title} 的所有 AI、系統架構、產品拆解與增長筆記。`}
+  canonicalPath="/search"
+  activeNav="search"
+>
+  <nav class="breadcrumbs" aria-label="麵包屑導覽">
+    <a href="/">知識庫首頁</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>站內搜尋</span>
+  </nav>
+
+  <header>
+    <h1 class="page-h1">站內搜尋</h1>
+    <p class="page-subtitle" id="search-status-text">輸入關鍵字即時搜尋全部標題、分類、標籤與摘要。</p>
+  </header>
+
+  <form id="search-page-form" style="margin-top:16px;display:flex;gap:8px;">
+    <input
+      id="search-page-input"
+      type="search"
+      placeholder="輸入關鍵字（例如：Claude、AI Agent、定價、系統架構…）"
+      class="subscribe-input"
+      autocomplete="off"
+    />
+    <button type="submit" class="btn-primary">搜尋</button>
+  </form>
+
+  <div class="section-tabs" role="tablist">
+    <button type="button" class="section-tab-btn active" data-search-section="all">全部</button>
+    <button type="button" class="section-tab-btn" data-search-section="note">筆記</button>
+    <button type="button" class="section-tab-btn" data-search-section="analysis">分析</button>
+    <button type="button" class="section-tab-btn" data-search-section="article">文章</button>
+  </div>
+
+  <div class="post-table-wrap" style="margin-top:14px;">
+    <table class="post-table">
+      <thead>
+        <tr>
+          <th>標題</th>
+          <th style="width:124px;">分類</th>
+          <th style="width:62px;">形式</th>
+        </tr>
+      </thead>
+      <tbody id="search-results-tbody"></tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (async function () {
+      const input = document.getElementById('search-page-input');
+      const form = document.getElementById('search-page-form');
+      const tbody = document.getElementById('search-results-tbody');
+      const statusEl = document.getElementById('search-status-text');
+      const tabs = document.querySelectorAll('[data-search-section]');
+
+      let allPosts = [];
+      let currentSection = 'all';
+
+      try {
+        const res = await fetch('/search-index.json');
+        allPosts = await res.json();
+      } catch {}
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function runSearch(query) {
+        const q = (query || '').trim().toLowerCase();
+        const terms = q.split(/\s+/).filter(Boolean);
+        let list = allPosts;
+        if (currentSection !== 'all') {
+          list = list.filter((p) => p.section === currentSection);
+        }
+        if (terms.length > 0) {
+          list = list.filter((p) => {
+            const hay = `${p.title} ${p.topic} ${(p.tags || []).join(' ')} ${p.summary || ''}`.toLowerCase();
+            return terms.every((t) => hay.includes(t));
+          });
+        }
+        if (statusEl) {
+          statusEl.textContent = q
+            ? `搜尋「${query.trim()}」共找到 ${list.length} 篇相關內容。`
+            : `共收錄 ${list.length} 篇已上架內容，輸入關鍵字即時篩選。`;
+        }
+        if (tbody) {
+          tbody.innerHTML = list
+            .slice(0, 120)
+            .map(
+              (p) => `
+              <tr>
+                <td>
+                  <a href="/post/${encodeURIComponent(p.slug)}" class="post-title-cell">
+                    <span class="post-dot" aria-hidden="true"></span>
+                    <span>${escapeHtml(p.title)}</span>
+                  </a>
+                </td>
+                <td class="post-meta-cell">
+                  <a href="/topic/${encodeURIComponent(p.topicSlug)}">${escapeHtml(p.topic)}</a>
+                </td>
+                <td class="post-meta-cell">${escapeHtml(p.sectionLabel)}</td>
+              </tr>
+            `
+            )
+            .join('');
+        }
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const initialQ = params.get('q') || '';
+      if (input) input.value = initialQ;
+      runSearch(initialQ);
+
+      input?.addEventListener('input', () => runSearch(input.value));
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = input?.value || '';
+        const url = new URL(window.location.href);
+        if (q.trim()) url.searchParams.set('q', q.trim());
+        else url.searchParams.delete('q');
+        window.history.replaceState({}, '', url);
+        runSearch(q);
+      });
+
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentSection = btn.getAttribute('data-search-section') || 'all';
+          tabs.forEach((b) => b.classList.toggle('active', b === btn));
+          runSearch(input?.value || '');
+        });
+      });
+    })();
+  </script>
+</DocLayout>

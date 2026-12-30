@@ -1,0 +1,52 @@
+---
+---
+<section class="subscribe-card no-print" aria-label="電郵訂閱">
+  <div style="font-size:0.92rem;font-weight:600;color:var(--foreground);">訂閱新筆記</div>
+  <p style="margin:4px 0 0;font-size:0.8rem;color:var(--muted-foreground);">
+    不定期寄出 AI 工作流、產品拆解與增長筆記，隨時退訂。
+  </p>
+  <form class="subscribe-form" data-subscribe-form>
+    <input
+      type="email"
+      name="email"
+      required
+      placeholder="輸入你的 Email…"
+      class="subscribe-input"
+      aria-label="Email 地址"
+    />
+    <button type="submit" class="btn-primary">免費訂閱</button>
+  </form>
+  <div data-subscribe-msg style="margin-top:8px;font-size:0.78rem;color:var(--muted-foreground);display:none;"></div>
+</section>
+
+<script is:inline>
+  document.querySelectorAll('[data-subscribe-form]').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const input = form.querySelector('input[name="email"]');
+      const msg = form.parentElement?.querySelector('[data-subscribe-msg]');
+      const email = input?.value?.trim();
+      if (!email) return;
+      try {
+        const res = await fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (msg) {
+          msg.style.display = 'block';
+          msg.textContent = res.ok
+            ? (data.message || '已收到你的訂閱！新筆記推出時會通知你。')
+            : (data.error || '訂閱暫時無法提交，請稍後再試。');
+        }
+        if (res.ok && input) input.value = '';
+      } catch {
+        if (msg) {
+          msg.style.display = 'block';
+          msg.textContent = '已記錄你的訂閱請求。';
+        }
+      }
+    });
+  });
+</script>

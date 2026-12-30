@@ -1,0 +1,93 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import { SITE_CONFIG } from '../../config/site';
+import { getPublishedPosts, getTagCounts } from '../../lib/posts';
+import { getTagColorClass } from '../../lib/tags';
+
+export function getStaticPaths() {
+  const posts = getPublishedPosts();
+  const tags = getTagCounts(posts);
+  return tags.map((t) => ({
+    params: { tag: t.name },
+  }));
+}
+
+const currentTag = Astro.params.tag!;
+const allPosts = getPublishedPosts();
+const allTags = getTagCounts(allPosts);
+const taggedPosts = allPosts.filter((p) => p.tags.includes(currentTag));
+---
+
+<DocLayout
+  title={`標籤：${currentTag}｜${SITE_CONFIG.title}`}
+  description={`共 ${taggedPosts.length} 篇標記為「${currentTag}」的精選筆記與分析。`}
+  canonicalPath={`/tags/${encodeURIComponent(currentTag)}`}
+  activeNav="tags"
+>
+  <nav class="breadcrumbs" aria-label="麵包屑導覽">
+    <a href="/">知識庫首頁</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="/tags">標籤總覽</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>{currentTag}</span>
+  </nav>
+
+  <header>
+    <h1 class="page-h1">
+      標籤：{currentTag}
+      <span class="page-h1-count tabular-nums">({taggedPosts.length})</span>
+    </h1>
+  </header>
+
+  <div class="tag-cloud" style="margin-top:16px;padding-bottom:18px;border-bottom:1px solid var(--border);">
+    {allTags.map((tag) => (
+      <a
+        href={`/tags/${encodeURIComponent(tag.name)}`}
+        class={`tag-pill ${getTagColorClass(tag.name)}`}
+        style={tag.name === currentTag ? 'outline:2px solid var(--foreground);outline-offset:1px;' : ''}
+      >
+        <span>{tag.name}</span>
+        <span class="tag-pill-count tabular-nums">{tag.count}</span>
+      </a>
+    ))}
+  </div>
+
+  <div class="post-table-wrap" style="margin-top:16px;">
+    <table class="post-table">
+      <thead>
+        <tr>
+          <th>標題</th>
+          <th style="width:124px;">分類</th>
+          <th style="width:62px;">形式</th>
+          <th style="width:190px;">標籤</th>
+        </tr>
+      </thead>
+      <tbody>
+        {taggedPosts.map((post) => (
+          <tr>
+            <td>
+              <a href={`/post/${post.slug}`} class="post-title-cell">
+                <span class="post-dot" aria-hidden="true"></span>
+                <span>{post.title}</span>
+              </a>
+            </td>
+            <td class="post-meta-cell">
+              <a href={`/topic/${post.topicSlug}`}>{post.topic}</a>
+            </td>
+            <td class="post-meta-cell">
+              <a href={`/section/${post.section}`}>{post.sectionLabel}</a>
+            </td>
+            <td class="post-tags-cell">
+              {post.tags.slice(0, 3).map((tag, i) => (
+                <>
+                  {i > 0 && '、'}
+                  <a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a>
+                </>
+              ))}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</DocLayout>

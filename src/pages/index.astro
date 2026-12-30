@@ -1,0 +1,194 @@
+---
+import DocLayout from '../layouts/DocLayout.astro';
+import LiveModelChart from '../components/LiveModelChart.astro';
+import { SITE_CONFIG } from '../config/site';
+import { getPublishedPosts } from '../lib/posts';
+
+const posts = getPublishedPosts();
+const noteCount = posts.filter((p) => p.section === 'note').length;
+const analysisCount = posts.filter((p) => p.section === 'analysis').length;
+const articleCount = posts.filter((p) => p.section === 'article').length;
+
+const compactPosts = posts.map((p) => ({
+  slug: p.slug,
+  title: p.title,
+  section: p.section,
+  sectionLabel: p.sectionLabel,
+  topic: p.topic,
+  topicSlug: p.topicSlug,
+}));
+---
+
+<DocLayout
+  title={SITE_CONFIG.fullTitle}
+  description={SITE_CONFIG.description}
+  canonicalPath="/"
+  activeNav="home"
+>
+  <header>
+    <h1 class="page-h1">{SITE_CONFIG.title}</h1>
+    <p class="page-subtitle">{SITE_CONFIG.description}</p>
+  </header>
+
+  <LiveModelChart />
+
+  <!-- Category Tabs -->
+  <div class="section-tabs" role="tablist" aria-label="文章分類篩選">
+    <button type="button" class="section-tab-btn active" data-section-tab="all" role="tab" aria-selected="true">
+      全部
+    </button>
+    <button type="button" class="section-tab-btn" data-section-tab="note" role="tab" aria-selected="false">
+      筆記 <span class="tab-count tabular-nums">{noteCount}</span>
+    </button>
+    <button type="button" class="section-tab-btn" data-section-tab="analysis" role="tab" aria-selected="false">
+      分析 <span class="tab-count tabular-nums">{analysisCount}</span>
+    </button>
+    <button type="button" class="section-tab-btn" data-section-tab="article" role="tab" aria-selected="false">
+      文章 <span class="tab-count tabular-nums">{articleCount}</span>
+    </button>
+  </div>
+
+  <!-- Featured / Random-sampled Post Table -->
+  <section aria-label="精選文章">
+    <div class="table-header-row">
+      <h2 class="table-section-title" id="home-table-heading">精選文章</h2>
+      <span class="table-hint">每次進站隨機換一批</span>
+    </div>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr>
+            <th>標題</th>
+            <th style="width:130px;">分類</th>
+            <th style="width:68px;">形式</th>
+          </tr>
+        </thead>
+        <tbody id="home-post-tbody">
+          {posts.slice(0, 40).map((post) => (
+            <tr>
+              <td>
+                <a href={`/post/${post.slug}`} class="post-title-cell">
+                  <span class="post-dot" aria-hidden="true"></span>
+                  <span>{post.title}</span>
+                </a>
+              </td>
+              <td class="post-meta-cell">
+                <a href={`/topic/${post.topicSlug}`}>{post.topic}</a>
+              </td>
+              <td class="post-meta-cell">
+                <a href={`/section/${post.section}`}>{post.sectionLabel}</a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {posts.length === 0 && (
+      <div style="padding:32px 16px;text-align:center;color:var(--muted-foreground);font-size:0.88rem;border:1px dashed var(--border);border-radius:8px;margin-top:12px;">
+        尚未同步 Notion 文章。請先於後台 <a href="/admin" style="text-decoration:underline;">/admin</a> 或執行 <code>npm run sync:notion</code> 匯入文章。
+      </div>
+    )}
+
+    <button type="button" id="home-show-more" class="show-more-btn" style="display:none;">
+      顯示更多文章
+    </button>
+  </section>
+
+  <script is:inline define:vars={{ compactPosts }}>
+    (function () {
+      const PAGE_SIZE = 40;
+      const ALL_SAMPLE_CAP = 89;
+      let currentTab = 'all';
+      let visibleCount = PAGE_SIZE;
+
+      function shuffle(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      const shuffledAll = shuffle(compactPosts);
+      const tbody = document.getElementById('home-post-tbody');
+      const showMoreBtn = document.getElementById('home-show-more');
+      const tabs = document.querySelectorAll('[data-section-tab]');
+
+      function getFiltered() {
+        if (currentTab === 'all') {
+          return shuffledAll.slice(0, Math.min(shuffledAll.length, ALL_SAMPLE_CAP));
+        }
+        return shuffledAll.filter((p) => p.section === currentTab);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function render() {
+        const list = getFiltered();
+        const slice = list.slice(0, visibleCount);
+        if (tbody) {
+          tbody.innerHTML = slice
+            .map(
+              (post) => `
+              <tr>
+                <td>
+                  <a href="/post/${encodeURIComponent(post.slug)}" class="post-title-cell">
+                    <span class="post-dot" aria-hidden="true"></span>
+                    <span>${escapeHtml(post.title)}</span>
+                  </a>
+                </td>
+                <td class="post-meta-cell">
+                  <a href="/topic/${encodeURIComponent(post.topicSlug)}">${escapeHtml(post.topic)}</a>
+                </td>
+                <td class="post-meta-cell">
+                  <a href="/section/${encodeURIComponent(post.section)}">${escapeHtml(post.sectionLabel)}</a>
+                </td>
+              </tr>
+            `
+            )
+            .join('');
+        }
+        const remaining = list.length - slice.length;
+        if (showMoreBtn) {
+          if (remaining > 0) {
+            showMoreBtn.style.display = 'inline-flex';
+            showMoreBtn.textContent = `顯示更多文章（尚餘 ${remaining} 篇）`;
+          } else {
+            showMoreBtn.style.display = 'none';
+          }
+        }
+      }
+
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentTab = btn.getAttribute('data-section-tab') || 'all';
+          visibleCount = PAGE_SIZE;
+          tabs.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          render();
+        });
+      });
+
+      showMoreBtn?.addEventListener('click', () => {
+        visibleCount += PAGE_SIZE;
+        render();
+      });
+
+      if (compactPosts.length > 0) {
+        render();
+      }
+    })();
+  </script>
+</DocLayout>

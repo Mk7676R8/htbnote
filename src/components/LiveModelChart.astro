@@ -1,0 +1,130 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+
+interface ModelEntry {
+  company: string;
+  product: string;
+  model: string;
+  score: number;
+  color: string;
+}
+
+interface LeaderboardData {
+  source: string;
+  sourceUrl: string;
+  updatedAtHKT: string;
+  maxScore: number;
+  models: ModelEntry[];
+}
+
+const dataPath = path.resolve(process.cwd(), 'public/data/leaderboard.json');
+let data: LeaderboardData = {
+  source: 'Artificial Analysis',
+  sourceUrl: 'https://artificialanalysis.ai/leaderboards/models',
+  updatedAtHKT: '尚未更新 HKT',
+  maxScore: 70,
+  models: [],
+};
+
+try {
+  if (fs.existsSync(dataPath)) {
+    data = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
+  }
+} catch {}
+---
+
+<section class="leaderboard-card" aria-label="四大 AI 公司模型能力即時比較">
+  <div class="leaderboard-top">
+    <span class="live-badge">
+      <span class="live-dot"></span>
+      Live · 公開榜單
+    </span>
+    <a
+      href={data.sourceUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      style="font-size:0.74rem;color:var(--muted-foreground);"
+    >
+      Artificial Analysis ↗
+    </a>
+  </div>
+  <h2 class="leaderboard-title">四大 AI 公司，模型能力即時比較</h2>
+  <p class="leaderboard-desc">同一把尺：以公開智能指數比較推理、編程與代理任務表現。</p>
+
+  <div class="leaderboard-grid-header">
+    <span>公司 / 產品</span>
+    <span>目前最強模型</span>
+    <span style="text-align:right;">指數</span>
+  </div>
+
+  <div id="leaderboard-rows">
+    {data.models.map((item) => {
+      const pct = Math.min(100, Math.max(0, (item.score / (data.maxScore || 70)) * 100));
+      return (
+        <div class="leaderboard-row">
+          <div class="lb-company">
+            <span class="lb-company-name">{item.company}</span>
+            <span class="lb-product-name">{item.product}</span>
+          </div>
+          <div class="lb-bar-wrap">
+            <span class="lb-model-name">{item.model}</span>
+            <div class="lb-track">
+              <div class="lb-fill" style={`width:${pct.toFixed(2)}%;background:${item.color};`}></div>
+            </div>
+          </div>
+          <div class="lb-score tabular-nums">{item.score.toFixed(1)}</div>
+        </div>
+      );
+    })}
+  </div>
+
+  <div class="leaderboard-footer">
+    <span>
+      資料來源：
+      <a href={data.sourceUrl} target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">
+        {data.source} ↗
+      </a>
+    </span>
+    <span id="leaderboard-updated">更新：{data.updatedAtHKT} · 每 6 小時自動抓取</span>
+  </div>
+</section>
+
+<script is:inline>
+  (async function () {
+    try {
+      const res = await fetch('/api/leaderboard');
+      if (!res.ok) return;
+      const live = await res.json();
+      if (!live || !Array.isArray(live.models) || live.models.length === 0) return;
+      const container = document.getElementById('leaderboard-rows');
+      const updated = document.getElementById('leaderboard-updated');
+      if (container) {
+        const maxScore = live.maxScore || 70;
+        container.innerHTML = live.models
+          .map((item) => {
+            const pct = Math.min(100, Math.max(0, (item.score / maxScore) * 100));
+            return `
+              <div class="leaderboard-row">
+                <div class="lb-company">
+                  <span class="lb-company-name">${item.company}</span>
+                  <span class="lb-product-name">${item.product}</span>
+                </div>
+                <div class="lb-bar-wrap">
+                  <span class="lb-model-name">${item.model}</span>
+                  <div class="lb-track">
+                    <div class="lb-fill" style="width:${pct.toFixed(2)}%;background:${item.color};"></div>
+                  </div>
+                </div>
+                <div class="lb-score tabular-nums">${Number(item.score).toFixed(1)}</div>
+              </div>
+            `;
+          })
+          .join('');
+      }
+      if (updated && live.updatedAtHKT) {
+        updated.textContent = `更新：${live.updatedAtHKT} · 每 6 小時自動抓取`;
+      }
+    } catch {}
+  })();
+</script>
