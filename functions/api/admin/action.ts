@@ -135,6 +135,91 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
         return jsonResponse({ ok: true, promos, message: '已儲存 SaaS 推廣設定，Cloudflare Pages 將自動更新。' });
       }
 
+      case 'create_post': {
+        const title = String(body.title || '').trim();
+        const content = String(body.content || '').trim();
+        if (!title) return jsonResponse({ error: '請輸入文章標題' }, 400);
+
+        const rawSlug = String(body.slug || '').trim();
+        const slug =
+          rawSlug ||
+          `htb-${Date.now().toString(36)}`
+            .toLowerCase()
+            .replace(/[^a-z0-9-]+/g, '-');
+        const section = ['note', 'analysis', 'article'].includes(body.section) ? body.section : 'note';
+        const topic = String(body.topic || 'AI 與科技').trim();
+        const topicSlug = String(body.topicSlug || 'ai-tech').trim();
+        const tags = Array.isArray(body.tags)
+          ? body.tags.map((t: unknown) => String(t).trim()).filter(Boolean)
+          : [];
+        const status = ['published', 'queued', 'draft'].includes(body.status) ? body.status : 'queued';
+        const today = getTodayHKT();
+
+        const indexFile = await ghGetFile(env, 'data/cms-index.json');
+        const items = indexFile ? JSON.parse(indexFile.text) : [];
+        const maxOrder = items.reduce(
+          (acc: number, it: any) =>
+            it.status === 'queued' && typeof it.scheduledOrder === 'number' && it.scheduledOrder < 9000
+              ? Math.max(acc, it.scheduledOrder)
+              : acc,
+          0
+        );
+        const scheduledOrder = status === 'queued' ? maxOrder + 1 : 0;
+
+        const fmLines = [
+          '---',
+          `slug: '${slug.replace(/'/g, "''")}'`,
+          `title: '${title.replace(/'/g, "''")}'`,
+          `section: '${section}'`,
+          `topic: '${topic.replace(/'/g, "''")}'`,
+          `topicSlug: '${topicSlug.replace(/'/g, "''")}'`,
+          `tags: [${tags.map((t: string) => `'${t.replace(/'/g, "''")}'`).join(', ')}]`,
+          `status: '${status}'`,
+          `publishedAt: '${status === 'published' ? today : ''}'`,
+          `updatedAt: '${today}'`,
+          `scheduledOrder: ${scheduledOrder}`,
+          `summary: '${String(body.summary || '').replace(/'/g, "''")}'`,
+          '---',
+          '',
+          content || '',
+          '',
+        ];
+        const mdPath = `content/posts/${slug}.md`;
+        const existingMd = await ghGetFile(env, mdPath);
+        await ghPutFile(env, mdPath, fmLines.join('\n'), `cms: add post ${slug}`, existingMd?.sha);
+
+        const nextEntry = {
+          slug,
+          title,
+          section,
+          topic,
+          topicSlug,
+          tags,
+          status,
+          publishedAt: status === 'published' ? today : '',
+          scheduledOrder,
+          updatedAt: today,
+        };
+        const filtered = items.filter((i: any) => i.slug !== slug);
+        filtered.push(nextEntry);
+        await ghPutFile(
+          env,
+          'data/cms-index.json',
+          JSON.stringify(filtered, null, 2),
+          `cms: index post ${slug}`,
+          indexFile?.sha
+        );
+
+        return jsonResponse({
+          ok: true,
+          slug,
+          message:
+            status === 'published'
+              ? `已上架「${title}」，Cloudflare Pages 將自動部署。`
+              : `已將「${title}」加入每日排程佇列（#${scheduledOrder}）。`,
+        });
+      }
+
       default:
         return jsonResponse({ error: `不支援的操作：${body.action}` }, 400);
     }

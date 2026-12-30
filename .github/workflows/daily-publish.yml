@@ -1,4 +1,4 @@
-name: Notion Sync & Daily Auto-Publish
+name: Daily Auto-Publish (10:00 HKT)
 
 on:
   schedule:
@@ -9,12 +9,12 @@ on:
       mode:
         description: 'Action to run'
         required: true
-        default: 'sync-and-publish'
+        default: 'publish-only'
         type: choice
         options:
+          - publish-only
           - sync-and-publish
           - sync-only
-          - publish-only
       target_slug:
         description: 'Optional: publish a specific slug immediately'
         required: false
@@ -24,7 +24,7 @@ permissions:
   contents: write
 
 jobs:
-  sync-and-publish:
+  daily-publish:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -39,12 +39,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Sync articles from Notion
+      - name: Optional Notion sync (only runs if NOTION_TOKEN secret is set)
         if: ${{ github.event.inputs.mode != 'publish-only' }}
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           NOTION_ROOT_PAGE_ID: ${{ vars.NOTION_ROOT_PAGE_ID || '430305bd73768162ade3dfc9d591ed92' }}
-        run: npm run sync:notion
+        run: |
+          if [ -n "$NOTION_TOKEN" ]; then
+            npm run sync:notion
+          else
+            echo "ℹ️ NOTION_TOKEN not configured; skipping Notion sync."
+          fi
 
       - name: Publish next queued article (1 per day)
         if: ${{ github.event.inputs.mode != 'sync-only' }}
@@ -66,6 +71,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore(cms): sync Notion & daily auto-publish"
+            git commit -m "chore(cms): daily auto-publish"
             git push
           fi

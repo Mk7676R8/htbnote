@@ -69,14 +69,13 @@ import { SITE_CONFIG } from '../config/site';
       <section id="cms-app-view" style="display:none;">
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
           <div>
-            <h1 style="margin:0;font-size:1.5rem;font-weight:700;">Notion 同步與排程 CMS</h1>
+            <h1 style="margin:0;font-size:1.5rem;font-weight:700;">HTBnote CMS 與每日排程</h1>
             <p style="margin:4px 0 0;font-size:0.84rem;color:var(--muted-foreground);">
-              每日香港時間 10:00 自動從 Notion 同步並上架排程佇列最前 1 篇文章。
+              直接新增／匯入文章到排程佇列，每日香港時間 10:00 自動上架 1 篇並部署至 Cloudflare Pages。
             </p>
           </div>
           <div class="cms-actions" style="margin-top:0;">
-            <button type="button" id="btn-sync-notion" class="btn-primary">↻ 立即同步 Notion</button>
-            <button type="button" id="btn-publish-next" class="btn-outline">🚀 立即上架第 1 篇</button>
+            <button type="button" id="btn-publish-next" class="btn-primary">🚀 立即上架第 1 篇</button>
             <button type="button" id="btn-toggle-daily" class="btn-outline">⏸ 暫停每日排程</button>
             <button type="button" id="btn-refresh" class="btn-outline">重新整理</button>
           </div>
@@ -98,16 +97,79 @@ import { SITE_CONFIG } from '../config/site';
             <div class="cms-stat-val" id="stat-draft">-</div>
           </div>
           <div class="cms-stat-card">
-            <div class="cms-stat-label">最後 Notion 同步</div>
-            <div class="cms-stat-val" id="stat-sync" style="font-size:0.9rem;margin-top:10px;">-</div>
+            <div class="cms-stat-label">每日排程狀態</div>
+            <div class="cms-stat-val" id="stat-sync" style="font-size:0.9rem;margin-top:10px;">HKT 10:00</div>
           </div>
         </div>
 
         <div class="section-tabs" style="margin-top:24px;">
           <button type="button" class="section-tab-btn active" data-cms-tab="queued">待上架排程佇列</button>
+          <button type="button" class="section-tab-btn" data-cms-tab="new">＋ 新增文章</button>
           <button type="button" class="section-tab-btn" data-cms-tab="published">已上架文章</button>
           <button type="button" class="section-tab-btn" data-cms-tab="promos">SaaS 產品推廣位 (SEO)</button>
-          <button type="button" class="section-tab-btn" data-cms-tab="settings">Notion 與排程設定</button>
+          <button type="button" class="section-tab-btn" data-cms-tab="settings">排程與精選設定</button>
+        </div>
+
+        <!-- Tab New: Create Post -->
+        <div id="tab-new" style="display:none;margin-top:16px;max-width:760px;">
+          <form id="cms-new-post-form" class="promo-item" style="display:flex;flex-direction:column;gap:12px;">
+            <div>
+              <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">文章標題 *</label>
+              <input id="np-title" required class="cms-input" placeholder="輸入文章標題…" />
+            </div>
+            <div class="cms-grid-2">
+              <div>
+                <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">形式</label>
+                <select id="np-section" class="cms-input">
+                  <option value="note">筆記</option>
+                  <option value="analysis">分析</option>
+                  <option value="article">文章</option>
+                </select>
+              </div>
+              <div>
+                <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">主題分類</label>
+                <select id="np-topic" class="cms-input">
+                  <option value="ai-tech|AI 與科技">AI 與科技</option>
+                  <option value="claude|Claude">Claude</option>
+                  <option value="chatgpt|ChatGPT">ChatGPT</option>
+                  <option value="gemini|Gemini">Gemini</option>
+                  <option value="muse|Muse">Muse</option>
+                  <option value="manus|Manus">Manus</option>
+                  <option value="iphone-guide|iPhone 實用教學">iPhone 實用教學</option>
+                  <option value="system-architecture|系統架構">系統架構</option>
+                  <option value="product-teardown|產品與軟件拆解">產品與軟件拆解</option>
+                  <option value="work-productivity|職場與生產力">職場與生產力</option>
+                  <option value="startup-money|創業與金錢">創業與金錢</option>
+                  <option value="writing-creation|寫作與創作">寫作與創作</option>
+                  <option value="psychology-habits|心理與習慣">心理與習慣</option>
+                  <option value="life-observation|生活觀察">生活觀察</option>
+                  <option value="health-running|健康與跑步">健康與跑步</option>
+                  <option value="brand-consumer|品牌與消費">品牌與消費</option>
+                  <option value="marketing-growth|行銷與增長">行銷與增長</option>
+                  <option value="membership-systems|會員系統">會員系統</option>
+                </select>
+              </div>
+              <div>
+                <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">標籤（以逗號分隔）</label>
+                <input id="np-tags" class="cms-input" placeholder="AI 工具, AI Agent, 科技趨勢" />
+              </div>
+              <div>
+                <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">上架方式</label>
+                <select id="np-status" class="cms-input">
+                  <option value="queued">加入每日排程（1 篇／日）</option>
+                  <option value="published">立即上架</option>
+                  <option value="draft">存為草稿</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">內文（支援 Markdown）</label>
+              <textarea id="np-content" rows="12" class="cms-input" style="height:auto;padding:10px;font-family:var(--font-mono);line-height:1.6;" placeholder="## 小標題&#10;&#10;在這裡貼上 Markdown 內容…"></textarea>
+            </div>
+            <div>
+              <button type="submit" class="btn-primary">儲存並提交至 GitHub</button>
+            </div>
+          </form>
         </div>
 
         <!-- Tab 1: Queued -->
@@ -418,11 +480,46 @@ import { SITE_CONFIG } from '../config/site';
           tab.addEventListener('click', () => {
             const name = tab.getAttribute('data-cms-tab');
             document.querySelectorAll('[data-cms-tab]').forEach((t) => t.classList.toggle('active', t === tab));
-            ['queued', 'published', 'promos', 'settings'].forEach((id) => {
+            ['queued', 'new', 'published', 'promos', 'settings'].forEach((id) => {
               const el = document.getElementById(`tab-${id}`);
               if (el) el.style.display = id === name ? 'block' : 'none';
             });
           });
+        });
+
+        // Create new post form
+        document.getElementById('cms-new-post-form')?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const title = document.getElementById('np-title').value.trim();
+          const section = document.getElementById('np-section').value;
+          const [topicSlug, topic] = document.getElementById('np-topic').value.split('|');
+          const tags = document
+            .getElementById('np-tags')
+            .value.split(/[,，、]/)
+            .map((s) => s.trim())
+            .filter(Boolean);
+          const status = document.getElementById('np-status').value;
+          const content = document.getElementById('np-content').value;
+          try {
+            const res = await apiFetch('/api/admin/action', {
+              method: 'POST',
+              body: JSON.stringify({
+                action: 'create_post',
+                title,
+                section,
+                topic,
+                topicSlug,
+                tags,
+                status,
+                content,
+              }),
+            });
+            showToast(res.message);
+            document.getElementById('cms-new-post-form').reset();
+            await loadState();
+          } catch (err) {
+            showToast(err.message, true);
+          }
         });
 
         // Top actions
