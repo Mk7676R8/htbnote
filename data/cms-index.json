@@ -1,1 +1,7555 @@
-[]
+[
+  {
+    "slug": "htb-314",
+    "title": "AI Review 天天報假警，團隊很快就會不看：讓 Bugbot 從否決理由學會規則",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 1,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-315",
+    "title": "Gemini 模型名還能呼叫，舊設定卻回 400：思考參數遷移驗收清單",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 2,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-316",
+    "title": "本機模型省了記憶體，速度卻跌四倍：KV Cache 先看 K、V 和 GPU 路徑",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 3,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-317",
+    "title": "AI 叫你安裝的套件，可能根本不存在：Slopsquatting 如何把幻覺變成供應鏈入口",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 4,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-318",
+    "title": "瀏覽器代理點完十個按鈕，任務仍未完成：別看操作表演，用最終狀態驗收",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 5,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-319",
+    "title": "不用即時回答的 AI 工作，為甚麼還付全價？Batch API 省一半，先守住 custom_id",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 6,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-320",
+    "title": "三個代理都說測試通過，卻沒人真的跑過：用 14 種故障拆穿假協作",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 7,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-321",
+    "title": "GPU 買得再貴，六成記憶體仍可能白放：AI 同時接客的瓶頸藏在 KV Cache",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 8,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-322",
+    "title": "AI 第一個字秒回，後面卻逐字卡住：推論成本要從兩段計",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 9,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-323",
+    "title": "資料庫還有空間，卻突然拒絕寫入：被延後的 VACUUM，正在耗盡交易壽命",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 10,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-324",
+    "title": "備份每天顯示成功，300GB 消失後卻救不回：你買的是安心，還是復原能力？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 11,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-325",
+    "title": "幾億筆資料不能停機搬家：最危險的不是複製，而是太早刪掉舊路",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 12,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-326",
+    "title": "一條防火牆規則，令全球斷線 27 分鐘：部署愈快，錯誤愈快放大",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 13,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-327",
+    "title": "監控全綠，只有一批客戶一直失敗：你缺的可能不是更多圖表",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 14,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-328",
+    "title": "用戶刪了帳戶，事件重播卻把資料救回來：不可變紀錄，怎樣真正學會忘記？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 15,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-329",
+    "title": "只剩一條壞訊息，整條 Kafka 隊列卻停住：加十個 Worker 也解不開最前面的結",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 16,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-330",
+    "title": "伺服器時間快幾毫秒，資料先後就可能倒轉：全球資料庫為何寧願等一下？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 17,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-331",
+    "title": "首頁換了 CDN，網站仍然打不開：真正卡住的，可能是另一個網域的 JavaScript",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 18,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-332",
+    "title": "快取只用六成記憶體，保存一次卻卡住服務：你漏算了 fork 的帳",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 19,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-333",
+    "title": "Linear 為甚麼不讓你任意設定？少幾個選項，團隊反而少開幾場會",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 20,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-334",
+    "title": "昨晚的分頁今早全消失：Arc 把整潔設成預設，為何反而打斷你的工作？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 21,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-335",
+    "title": "Telegram 換手機就能接着聊：這份方便，為何沒有延伸到祕密對話？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 22,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-336",
+    "title": "Signal 有用戶名，卻不讓人搜尋你：聯絡入口，為甚麼應該可以撤回？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 23,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-337",
+    "title": "Zoom 裏那張自己的臉，為何讓你越開會越累？一個預覽格子的認知帳單",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 24,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-338",
+    "title": "你發 Calendly 省了三封電郵，客戶卻不想約你：排程介面其實在安排誰遷就誰",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 25,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-339",
+    "title": "Waze 想你多回報，卻又怕你回報太多：導航積分為何會和路況準確度打架？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 26,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-340",
+    "title": "GitHub 那個綠色批准，究竟批准了哪一版？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 27,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-341",
+    "title": "1Password 多出那串長碼，不是多一道麻煩：它改寫了帳戶被偷走的後果",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 28,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-342",
+    "title": "Miro 把便利貼藏起來，會議才有機會聽見真正的想法",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 29,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-343",
+    "title": "Todoist 多打一個驚嘆號，下一次提醒就改期：自然語言待辦為甚麼仍要你懂時間規則？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 30,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-344",
+    "title": "你只想清手機空間，Google Photos 卻可能連備份一起刪：垃圾桶少說了哪句話？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 31,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-345",
+    "title": "五個人都能改，最後卻沒人敢定：Google 文件的建議模式，其實在分配決策權",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 32,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-346",
+    "title": "VS Code 問你信不信這個資料夾：你以為只是開檔，其實正在批准哪些程式執行？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 33,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-347",
+    "title": "Kindle 的書已付款，卻仍可能被收回：電子書的「購買」究竟買到甚麼？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 34,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-348",
+    "title": "BeReal 限你兩分鐘拍照，為甚麼你還是會等到最好看的時刻？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 35,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-349",
+    "title": "訊息來回三次還沒結論？你的非同步工作缺了一條轉線規則",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 36,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-350",
+    "title": "升主管後只在週末寫程式：你拿到的是加薪，還是換了職業？",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 37,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-351",
+    "title": "簡報講得很順，決策還是卡住：先寫一份不用你解說的提案",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 38,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-352",
+    "title": "刪掉三十二萬小時會議後，真正要改的是誰有權說「不用開」",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 39,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-353",
+    "title": "下午三點那場半小時會議，為甚麼連你的上午都做不成事？",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 40,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-354",
+    "title": "老闆每天追進度，你少報的一句話，正在逼他把手伸回來",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 41,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-355",
+    "title": "全隊少了你就會散，升職卻沒有你：先查清補位算不算成績",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 42,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-356",
+    "title": "你答應下週交，只因為「平均五天」？交期應該附上一個完成機率",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 43,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-357",
+    "title": "開工前先宣布專案已經失敗，平時不敢說的風險才會浮上來",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 44,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-358",
+    "title": "老闆說「交給你」，卻每一步都推翻：你們從未講清楚誰能拍板",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 45,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-359",
+    "title": "三千個客人一次付款，卻要你服務十年：終身優惠的負債怎樣算？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 46,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-360",
+    "title": "賣 39 港元的數碼產品，近三成先不見了：零月費平台替你省下的，可能只是錯覺",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 47,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-361",
+    "title": "做出 App 就能收月費？七萬五千個產品裡，八成兩年仍過不了每月七千八百港元",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 48,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-362",
+    "title": "一個人接三十個月費客，靠的不是無限產能：你賣的是排隊權，還是交付量？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 49,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-363",
+    "title": "大客肯付十倍月費，你反而接不起：企業採購的合規帳單誰埋？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 50,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-364",
+    "title": "你只想養起一家人，投資者卻要你賣十億：收第一筆資金前，先看懂回報條款",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 51,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-365",
+    "title": "買家說值四倍，你卻乘上營業額：微型 SaaS 出售前最貴的一次算錯",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 52,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-366",
+    "title": "搬走雲端每月省一千三百港元，卻多十小時維護：你省的是帳單，還是漏算了自己？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 53,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-367",
+    "title": "客戶不肯月月付，你就不能做軟件生意？把永久使用權和更新費拆開再算",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 54,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-368",
+    "title": "訂戶沒有取消，錢卻沒收到：每月收入表漏掉的那批失敗扣款",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 55,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-369",
+    "title": "標題多一個負面詞，點擊率就升？先看清那 2.3％ 到底買到甚麼",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 56,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-370",
+    "title": "你把長文硬湊成七分鐘，可能正在照抄十三年前的平均數",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 57,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-371",
+    "title": "每句都很短，讀者還是想走：你的文章缺的可能是句長落差",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 58,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-372",
+    "title": "你寫了十件事，讀者只看到流水帳：把「然後」改成「但是」與「因此」",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 59,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-373",
+    "title": "每期電子報都換花樣，讀者反而不開：三百萬訂閱的固定欄目啟示",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 60,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-374",
+    "title": "開信率升到五成，文章未必有人讀：先拆掉電子報最漂亮的假訊號",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 61,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-375",
+    "title": "一篇文章被看完就忘，一個詞卻被全世界借走：創作者如何替觀察命名",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 62,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-376",
+    "title": "120 次只猜中 3 次：你省掉的背景，正是讀者看不懂的那一步",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 63,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-377",
+    "title": "舊文章不用重發，也能愈寫愈值錢：把每次發佈當成第一版",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 64,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-378",
+    "title": "把「可能」全刪掉，文章就更有力？真正成熟的論點，先要畫清邊界",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 65,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-379",
+    "title": "你以為晚上一事無成，是白天把意志力用光：這個說法經得起實驗嗎？",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 66,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-380",
+    "title": "搬家後三個月，是改掉舊習慣的窗口：別急著把生活復原",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 67,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-381",
+    "title": "好習慣不用先吃苦：把最想聽的下一章，留給最不想做的家務",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 68,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-382",
+    "title": "待辦寫得再清楚也會忘：每件事都欠一個會出現的觸發點",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 69,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-383",
+    "title": "文件關掉了，腦袋還在加班：離開前寫下怎樣接回，比清空待辦更有用",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 70,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-384",
+    "title": "卡住時別再坐著逼答案：散步能讓你想多一點，卻未必想得更對",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 71,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-385",
+    "title": "本來很喜歡的事，一設獎勵就不想做：你把興趣變成了等獎金",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 72,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-386",
+    "title": "你說這次只要三天，卻從不翻上次的紀錄：時間估算為何總是失準？",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 73,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-387",
+    "title": "存錢最難的不是少買一杯咖啡：是你隨時可以推翻昨天的決定",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 74,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-388",
+    "title": "每天只會說「很累」？你可能連自己在怕甚麼都未分清",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 75,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-389",
+    "title": "只是關掉定位，你為甚麼突然變成不值得信任的人？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 76,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-390",
+    "title": "買杯咖啡還要證明自己大方？小費螢幕把拒絕變成失禮",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 77,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-391",
+    "title": "只是想喫頓飯，為甚麼還要替餐廳當半小時客服？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 78,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-392",
+    "title": "每天在人群裏戴上耳機，你可能把偶然相遇也關掉了",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 79,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-393",
+    "title": "錄完整場演唱會，卻記不起那一晚：我們到底為誰留下影片？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 80,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-394",
+    "title": "每次有人說「你可以拿去賣」，你就少了一件只為自己做的事",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 81,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-395",
+    "title": "你替孩子記錄童年，為甚麼要讓全世界先認識他？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 82,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-396",
+    "title": "同一盒雞蛋，你可能比朋友貴：手機購物正在拿走共同的價錢",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 83,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-397",
+    "title": "跑到快變散步，心率還是超標：你追的 Zone 2，可能一開始就設錯",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 84,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-398",
+    "title": "四組四分鐘跑到崩潰，VO₂ max 卻沒起色：你把間歇練成了淘汰賽",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 85,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-399",
+    "title": "長跑每小時吞三包能量膠，胃卻先投降：你漏練了真正的補給能力",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 86,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-400",
+    "title": "跑量加了，體重沒跌，人卻一直累：你可能把吃不夠誤認成練太多",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 87,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-401",
+    "title": "同一配速，心率愈跑愈高：炎熱長跑不是靠意志力守住數字",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 88,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-402",
+    "title": "比賽前少跑四成，反而跑得更好：最難的訓練，是停止補交里數",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 89,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-403",
+    "title": "VO₂ max 沒升，跑步卻更省力：你漏看的不是心肺，是每一步的耗能",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 90,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-404",
+    "title": "超馬真正拖垮你的，可能不是慢，而是每個補給站都要重新開會",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 91,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-405",
+    "title": "買始祖鳥的人未必上山，它為何砍掉最好賣的日常服？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 92,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-406",
+    "title": "跑鞋每月交租，穿完還要寄回去：On 的環保實驗卡在你家門口",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 93,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-407",
+    "title": "吸塵機品牌憑甚麼賣捲髮器？真正值錢的，是把氣流本領搬進浴室",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 94,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-408",
+    "title": "Labubu 為何突然掛上手袋？泡泡瑪特真正賣出的，是一個會出門的角色",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 95,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-409",
+    "title": "Crocs 鞋面的小洞，養出 21 億港元生意：個人化未必要訂製整雙鞋",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 96,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-410",
+    "title": "五款鞋撐起七成六收入：Birkenstock 為甚麼不怕你覺得它年年一樣？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 97,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-411",
+    "title": "冷藏箱太耐用，YETI 怎樣長出下一盤生意？答案在同一次出門",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 98,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-412",
+    "title": "咖啡膠囊上的條碼，替誰決定味道？Nespresso 把配方寫進包裝",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 99,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-413",
+    "title": "網上賣眼鏡起家，Warby Parker 為甚麼反而開到第 300 間店？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 100,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-414",
+    "title": "護唇膏改成純素，老客卻不肯買：Glossier 改掉的，是那個最重要的購買理由",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 101,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-415",
+    "title": "NB美製鞋只承諾七成：說清楚邊界，品牌反而更值得信",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 102,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-416",
+    "title": "想買更耐穿的馬汀靴，最後找到舊工廠：Logo 和製鞋本領，原來可以分家",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 103,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-417",
+    "title": "ALDI 把條碼印滿包裝：你以為難看，它正在替每次結帳省下一個動作",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 104,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-418",
+    "title": "帳篷兩秒彈開，收起來卻讓人崩潰：爆款最該補上的，往往是最後一步",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 105,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-419",
+    "title": "幾萬頁不用幾萬篇文章：把客戶正在查的資料，接成能成交的搜尋入口",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 106,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-420",
+    "title": "廣告報表說你賺大錢，停投後生意卻沒跌：先分清帶來與攔截的訂單",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 107,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-421",
+    "title": "客戶約一次會，就替你示範一次產品：把非用戶放進增長設計",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 108,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-422",
+    "title": "客人已把商品放進購物車，為何還要逼他先開帳戶？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 109,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-423",
+    "title": "電子報寄得愈勤，愈多人收不到：先修好寄件身份，再想下一封寫甚麼",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 110,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-424",
+    "title": "冷電郵無人回，先別改問候句：用一頁可核對的診斷，代替自我介紹",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 111,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-425",
+    "title": "多出來的十張照片，怎樣變成分銷入口？讓別人的作品替你持續曝光",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 112,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-426",
+    "title": "A／B 測試只差 0.2 個百分點，輸家竟翻成贏家：先驗數據，再決定改版",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 113,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-427",
+    "title": "社群五萬人仍然沒用？先找出那些無人回答的問題",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 114,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-428",
+    "title": "開信率愈漂亮，生意愈可能在原地：你的自動跟進，正在回應機器",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 115,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-429",
+    "title": "篩選器愈好用，搜尋入口可能愈難被找到：先管網址，再加內容",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 116,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-430",
+    "title": "千次曝光越買越便宜，品牌卻可能消失在垃圾網站：投廣告前，先查域名清單",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 117,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-431",
+    "title": "整合做完沒人用？把合作夥伴的客戶入口，接回你的產品",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 118,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-432",
+    "title": "內容很多人轉寄，卻沒人引用：把營運數據變成別人缺少的證據",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 119,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-433",
+    "title": "年費近七千港元的白金卡，為甚麼還要你每季追着優惠券跑？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 120,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-434",
+    "title": "你儲下的酒店點數值多少，竟要看酒店業主肯不肯收貨？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 121,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-435",
+    "title": "Panera 把無限飲品改成每月三十次：它想留下的，未必是最常喝的人",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 122,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-436",
+    "title": "二手健身車到手，還要先付約740港元：Peloton 為何向新會員收啟用費？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 123,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-437",
+    "title": "花約二百三十四港元買終身會員，REI 真正賣的不是折扣，而是參與權",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 124,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-438",
+    "title": "同一堂健身課，今天七點、明天十一點：ClassPass 賣你的到底是甚麼？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 125,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-439",
+    "title": "十一萬人排隊入會，Soho House 卻暫停收客：會員愈多，為甚麼反而愈不值錢？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 126,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-440",
+    "title": "同樣收月費看電影，為甚麼 AMC 撐得住，MoviePass 卻曾經倒下？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 127,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-441",
+    "title": "同一點數，網站買會過期、手機買卻不會：會員最容易忽略的權利差",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 128,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-442",
+    "title": "加了更多福利，月費再貴五成，Game Pass 為甚麼反而流失數百萬會員？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 129,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-464",
+    "title": "Marketing 101：客人已買過，為何還收到新客優惠？用 CDP 做對分眾",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "個人化行銷",
+      "數據架構",
+      "會員系統",
+      "增長飛輪"
+    ],
+    "status": "queued",
+    "publishedAt": "",
+    "scheduledOrder": 130,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-313",
+    "title": "PDF 全文抽完，圖表答案卻不見了：我用 ColPali 搜尋整頁影像",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-30",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "htb-312",
+    "title": "知識圖譜還沒有人問，成本已經先付了：LazyGraphRAG 的延遲整理實驗",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-29",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "htb-311",
+    "title": "AI 說「我會替你查」，後面卻沒有動作：翻 100 條 Trace 找出客服斷線位",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-28",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-28"
+  },
+  {
+    "slug": "htb-465",
+    "title": "用 Claude 砌一份會自動更新的每月開支表：由散亂紀錄到分類總額",
+    "section": "note",
+    "topic": "Claude",
+    "topicSlug": "claude",
+    "tags": [
+      "Claude",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-466",
+    "title": "旅行最花時間的不是去玩，是把日期、預算和同行者湊成一份能走的行程",
+    "section": "note",
+    "topic": "Claude",
+    "topicSlug": "claude",
+    "tags": [
+      "Claude",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-467",
+    "title": "月報總數怎麼又對不上？用 Claude 查 CSV，但別把答案交給它",
+    "section": "note",
+    "topic": "Claude",
+    "topicSlug": "claude",
+    "tags": [
+      "Claude",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-468",
+    "title": "電郵和行事曆交給 Claude 前，先把權限看清楚",
+    "section": "note",
+    "topic": "Claude",
+    "topicSlug": "claude",
+    "tags": [
+      "Claude",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-469",
+    "title": "Gmail 郵件太散？用 Claude 整理成表格，先定欄位再逐筆覆核",
+    "section": "note",
+    "topic": "Claude",
+    "topicSlug": "claude",
+    "tags": [
+      "Claude",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-470",
+    "title": "不會畫圖也能做宣傳圖：用 ChatGPT 把普通照片變成社交帖文、海報或產品圖",
+    "section": "note",
+    "topic": "ChatGPT",
+    "topicSlug": "chatgpt",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-471",
+    "title": "求職資料散在十個對話？用 ChatGPT Project 建一個長期工作台",
+    "section": "note",
+    "topic": "ChatGPT",
+    "topicSlug": "chatgpt",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-472",
+    "title": "買大件之前先做功課：用 ChatGPT Deep Research 比較選項並核對來源",
+    "section": "note",
+    "topic": "ChatGPT",
+    "topicSlug": "chatgpt",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-473",
+    "title": "別再只問一句：用 ChatGPT 把工作草稿改到可交付",
+    "section": "note",
+    "topic": "ChatGPT",
+    "topicSlug": "chatgpt",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-474",
+    "title": "即時消息別靠印象：用 ChatGPT 搜尋網頁，逐條核實來源",
+    "section": "note",
+    "topic": "ChatGPT",
+    "topicSlug": "chatgpt",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-475",
+    "title": "Gemini 電腦操作代理能做甚麼？哪些網頁步驟要由人確認？",
+    "section": "note",
+    "topic": "Gemini",
+    "topicSlug": "gemini",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-476",
+    "title": "別再每次重打同一段指示：替 Gemini 建一個專屬文字助手",
+    "section": "note",
+    "topic": "Gemini",
+    "topicSlug": "gemini",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-477",
+    "title": "商品照不用重拍：用 Gemini 保留主體，快速做出多款上架圖",
+    "section": "note",
+    "topic": "Gemini",
+    "topicSlug": "gemini",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-478",
+    "title": "大額消費別靠感覺：用 Gemini Deep Research 把選擇攤開來比",
+    "section": "note",
+    "topic": "Gemini",
+    "topicSlug": "gemini",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-479",
+    "title": "教學片看了三遍還是記不住？用 Gemini 抽重點，整理成可複習的筆記",
+    "section": "note",
+    "topic": "Gemini",
+    "topicSlug": "gemini",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-480",
+    "title": "想用 Muse 經營 IG？先別急著讓它替你出帖，從通知整理到排程逐步覆核",
+    "section": "note",
+    "topic": "Muse",
+    "topicSlug": "muse",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-481",
+    "title": "網購比到眼花？第一次交代代辦給 Muse，先只讀、再逐項批准",
+    "section": "note",
+    "topic": "Muse",
+    "topicSlug": "muse",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-482",
+    "title": "交旅行或預約給 Muse 前，先過這張「搜尋、比較、確認、付款」清單",
+    "section": "note",
+    "topic": "Muse",
+    "topicSlug": "muse",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-483",
+    "title": "求職信寄出前先停一停：用 Muse 管好職位、申請資料與跟進",
+    "section": "note",
+    "topic": "Muse",
+    "topicSlug": "muse",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-484",
+    "title": "連接電郵、付款或購物帳戶前，先替 Muse 劃好「不可代按」紅線",
+    "section": "note",
+    "topic": "Muse",
+    "topicSlug": "muse",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-485",
+    "title": "每份工都要重寫履歷？用 Manus 對照職位要求，先產出可核實草稿",
+    "section": "note",
+    "topic": "Manus",
+    "topicSlug": "manus",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-486",
+    "title": "課程目標有了，教材卻未必能上課：用 Manus 起草，再逐項驗收",
+    "section": "note",
+    "topic": "Manus",
+    "topicSlug": "manus",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-487",
+    "title": "待辦愈記愈亂？用 Manus 把生活小工具做成可測原型",
+    "section": "note",
+    "topic": "Manus",
+    "topicSlug": "manus",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-488",
+    "title": "別再叫 Manus「幫我做簡報」：先講清楚這五件事，初稿才有得改",
+    "section": "note",
+    "topic": "Manus",
+    "topicSlug": "manus",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-489",
+    "title": "不要只問一句問題：把多步驟工作講成明確目標、交付物和檢查點",
+    "section": "note",
+    "topic": "Manus",
+    "topicSlug": "manus",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-27",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "htb-310",
+    "title": "AI 裁判有 95％ 準確率，可能一個錯都抓不到：先分開量度漏報與誤報",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-24",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "htb-309",
+    "title": "一萬列客戶資料，模型其實不用看：用 MCP Code Mode 搬資料，先把隱私留在程式裡",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-23",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "slug": "htb-308",
+    "title": "代理一直查錯人，先別改提示詞：把 user 換成 user_id，再重跑工具評測",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-22",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "slug": "htb-307",
+    "title": "提示詞只換了日期，快取優惠就消失：長文件要這樣排，查詢才真正命中",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-21",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "slug": "htb-306",
+    "title": "JSON 合法，欄位卻漏一半：我用 Ollama 做本機抽取，必須過兩層驗收",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-20",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "htb-305",
+    "title": "AI 寫碼榜拿八十分，專案仍會失敗：先查測試有沒有把答案洩漏",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-19",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "slug": "htb-304",
+    "title": "你覺得 Cursor 快了兩成，計時卻慢了：一週做出可信的 AI 對照實驗",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-18",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "htb-303",
+    "title": "RAG 找不到產品編號，換模型也沒用：我替每個段落補上 50 個 Token",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-17",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "htb-302",
+    "title": "資料庫唯讀，AI 仍然可以洩密：用 Cursor 前，先拆開憑證與客戶留言的權限",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-16",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "slug": "htb-301",
+    "title": "你沒有按下那個工具，私密資料仍可能外流：安裝 MCP 前先查這幾項",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-15",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "htb-453",
+    "title": "iPhone 耗電異常排查指南：從系統活動與電池健康找出續航問題",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-454",
+    "title": "iPhone 電池健康度怎麼看？查詢路徑、提示訊息解讀與換機前 LINE 備份教學",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-455",
+    "title": "LINE 聊天記錄完整備份與換機還原教學：iPhone 用家避開遺失對話的排查步驟",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-456",
+    "title": "iPhone 垃圾簡訊過濾與未知寄件人排查指南",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-457",
+    "title": "iPhone 封鎖騷擾來電與訊息：電話、FaceTime、訊息及 LINE 設定",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-458",
+    "title": "iPhone Safari 清除網站資料與快取設定教學：保留瀏覽記錄與排查登入問題的完整步驟",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-459",
+    "title": "iPhone 隱藏鎖定畫面通知內容教學：全域設定、個別 App 與 LINE 隱私排查",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-460",
+    "title": "關閉 App 追蹤請求教學：阻截跨程式廣告追蹤與管理個別權限",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-461",
+    "title": "新 iPhone 首次設定與資料移轉指南：開機啟用、無縫換機與通訊記錄安全備份",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-462",
+    "title": "iPhone 隱私權設定檢查教學：全方位排查 App 權限與分享狀態",
+    "section": "note",
+    "topic": "iPhone 實用教學",
+    "topicSlug": "iphone-guide",
+    "tags": [
+      "iPhone 實用教學"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-14",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "htb-001",
+    "title": "職位還在，流程已被 AI 接手，你還剩多少籌碼？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-002",
+    "title": "每天把 AI 的答案搬來搬去，你仍在替它打工",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-003",
+    "title": "AI 把答案做成低價貨：你的高收費靠甚麼撐住",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-004",
+    "title": "AI 寫碼越快，Python 越不是預設答案",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-005",
+    "title": "AI 寫碼愈快，誰替你付凌晨救火的代價",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-006",
+    "title": "你敢把強積金交給連算錯都說得有理的 AI？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-007",
+    "title": "每個流程買一個代理，你的預算正在重複付款",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-008",
+    "title": "Google 還在：你先問 AI，再回頭查證",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-009",
+    "title": "靠補貼撐起的 AI 新創，低價就是倒數計時",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-010",
+    "title": "Agent 越跑越貴，你正為凌亂工作台埋單",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-011",
+    "title": "AI 替老闆省掉你的薪金，誰來買他的產品？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-012",
+    "title": "每月出糧都說再忍一下，你把人生存到哪天才用？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-013",
+    "title": "副業進帳，辭職信先別寄：六成薪水扣完成本才算數",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-014",
+    "title": "粉絲再多也是租來的，別把平台當家底",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-015",
+    "title": "客人忍住不投訴，你就繼續浪費他的時間",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-016",
+    "title": "公司賣了、錢到手了，你還能怎樣介紹自己？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-017",
+    "title": "每天追消息、換股票，你正親手放大投資虧損",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-018",
+    "title": "專家沒空發文：AI 生意賺的是替他判斷",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-019",
+    "title": "財務自由不是存款無上限，是生活有底數",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-020",
+    "title": "AI 炒股跑贏大盤，你敢讓本金先跌兩成？",
+    "section": "analysis",
+    "topic": "創業與金錢",
+    "topicSlug": "startup-money",
+    "tags": [
+      "商業模式",
+      "創業策略",
+      "定價與變現"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-021",
+    "title": "主管連回饋都拖，憑甚麼要你當公司是家？",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-022",
+    "title": "你每天收藏的乾貨，正在抹掉別人記住你的理由",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-023",
+    "title": "小改動要十五人批准：公司獎勵的是避責，不是做事",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-024",
+    "title": "把 Token 當績效，就是逼工程師替數字打工",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-025",
+    "title": "外賣送到只剩火氣，你付了運費還要賠時間",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-026",
+    "title": "不想轉工，就要等加薪時才發現自己被低估？",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-027",
+    "title": "每次為使命吞下委屈，你都在替管理層埋單",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-028",
+    "title": "程式碼交了，團隊看不懂：AI 把理解債留給你",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-029",
+    "title": "坐滿八小時不叫有產出，辦公椅不是成績表",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-030",
+    "title": "管理層忙著縮辦公室，你還在押上職涯等反彈？",
+    "section": "note",
+    "topic": "職場與生產力",
+    "topicSlug": "work-productivity",
+    "tags": [
+      "工作效率",
+      "決策思維",
+      "職場與職涯"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-031",
+    "title": "四十歲後，你買得起保健品，還提得動一袋米嗎？",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-032",
+    "title": "躺上床還在回訊息，你把睡前變成另一場加班",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-033",
+    "title": "深夜終於輪到自己：追劇宵夜正在擠走你的睡眠",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-034",
+    "title": "跑得快的人寫的心得，不是你的馬拉松攻略",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-035",
+    "title": "課表換了一套又一套，你的增肌時間正花在重頭適應",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-036",
+    "title": "睡前清單全做齊，為甚麼你還是睜眼到天亮？",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-037",
+    "title": "六十歲後，別再拿「以前做得到」逼今天的身體",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-038",
+    "title": "跑鞋穿好了，還是不敢出門：你被「跑者資格」困住了",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-039",
+    "title": "買下抗老療程，不等於買回被你透支的健康",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-040",
+    "title": "老公開始養生，老婆的時間先被拿去埋單",
+    "section": "article",
+    "topic": "健康與跑步",
+    "topicSlug": "health-running",
+    "tags": [
+      "健康管理",
+      "耐力與複利"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-041",
+    "title": "為什麼商場愈開愈漂亮，你的城市反而愈看愈陌生？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-042",
+    "title": "每次開會只問轉換率，你都在把品牌做窄",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-043",
+    "title": "不買廣告，別省錯地方：你要買下貨架上的三秒",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-044",
+    "title": "小店定價不是鬥便宜，是搶先決定顧客跟誰比",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-045",
+    "title": "AI 搜尋框忙著搶鏡，你找答案還得多繞一圈",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-046",
+    "title": "連鎖店出錯你肯等，為何小店慢一點就要挨罵？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-047",
+    "title": "你挑了半天的辣椒醬，最後只買到同一套文青模板",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-048",
+    "title": "聖誕禮物愈買愈貴：願望清單藏著理想生活的入場費",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-049",
+    "title": "健康食品先替你劃分階級，再談營養",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-050",
+    "title": "店外人龍替品牌造勢，你用時間和金錢埋單",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-051",
+    "title": "你把字句修得滴水不漏，為甚麼讀起來完全沒有你？",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-052",
+    "title": "你把作業修得像人，卻連自己的論點都答不出",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-053",
+    "title": "寫完還要驗明正身：AI 標籤把創作者推上被告席",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-054",
+    "title": "追蹤數救不了生意，能反覆接觸買家的渠道才行",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-055",
+    "title": "死撐一整天，還逼自己寫作：連休息時間也賠進去",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-056",
+    "title": "每次發文都等靈感，你憑甚麼靠寫作賺錢？",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-057",
+    "title": "你每天刪掉的第一句，正在拖垮你的寫作",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-058",
+    "title": "電子報寫完就沒下文：增長卡在讀者遇不見你",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-059",
+    "title": "爆文養不起你，讀者的信任才是寫作生意",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-060",
+    "title": "一千人已訂閱，你還在花時間等一萬人",
+    "section": "note",
+    "topic": "寫作與創作",
+    "topicSlug": "writing-creation",
+    "tags": [
+      "寫作方法",
+      "內容創作"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-061",
+    "title": "下班後連文件都不敢開，你怕累，還是怕自己不行？",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-062",
+    "title": "每天累到只剩滑手機，你把想逃離的日子練得更熟",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-063",
+    "title": "滑手機半小時，開工五分鐘就逃：即時快感如何搶走你的動力",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-064",
+    "title": "全世界都在同意你，只是同一批聲音洗滿了你的螢幕",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-065",
+    "title": "你把話說得人人舒服，代價是下班後繼續內耗",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-066",
+    "title": "人生每一步都走對，為甚麼越來越不像自己？",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-067",
+    "title": "你每天收藏的咖啡店，正替你的逃避上一層濾鏡",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-068",
+    "title": "同桌吃了半輩子：我們把家人的人生留成空白",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-069",
+    "title": "自律救不了你，別再替不重要的事加班",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-070",
+    "title": "人工年年加，人生只剩返工和補眠",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-071",
+    "title": "飯局上，你不喝那杯酒，就得交代自己？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-072",
+    "title": "每天都說等有空，你正在把人生排到最後",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-073",
+    "title": "飯局總說下次：父母的見面額度，正在被忙碌扣走",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-074",
+    "title": "女人最該停掉的美容項目，是討人喜歡",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-075",
+    "title": "聚會越努力炒熱氣氛，回家越要花時間收拾自己",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-076",
+    "title": "除了婚禮，你還能在哪裏見到自己的朋友？",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-077",
+    "title": "四十歲還在對照別人的進度，人生就一直被催交貨",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-078",
+    "title": "每句話都先替自己買保險：你正把相處變成一場形象審查",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-079",
+    "title": "一個人去曼谷十天，排滿行程就是把自由交出去",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-080",
+    "title": "陌生人說這是我家，憑甚麼要你承擔安全代價",
+    "section": "article",
+    "topic": "生活觀察",
+    "topicSlug": "life-observation",
+    "tags": [
+      "生活觀察",
+      "當代日常"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-081",
+    "title": "找件商品都要迷路，版面再乾淨有甚麼用？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-082",
+    "title": "你每天叫 AI 做得專業，正在把介面磨成同一張臉",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-083",
+    "title": "網站要你猜下一步：混亂介面把你擋在服務門外",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-084",
+    "title": "研究做得再多，也救不了早已拍板的產品",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-085",
+    "title": "換個 Logo 就叫升級，你的熟悉感正在替它埋單",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-086",
+    "title": "換了職稱，你就能從畫圖走上產品決策桌？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-087",
+    "title": "你每往首頁塞一個賣點，就多給訪客一個離開的理由",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-088",
+    "title": "小宅越佈置越擠：吃掉空間的，是你買錯的比例",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-089",
+    "title": "取消訂閱不是轉化失敗，別把出口做成關卡",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-090",
+    "title": "老闆改一次方向，你就多賠一輪下班時間",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-091",
+    "title": "平台明天不再推薦你，多少粉絲還找得到你？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-092",
+    "title": "增長一慢就加碼廣告，你只是在替留不住人的漏斗埋單",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-093",
+    "title": "排名衝上首頁：Google 用你的內容截走讀者",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-094",
+    "title": "拖垮行銷的不是爛點子，是好點子排隊等上線",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-095",
+    "title": "等客戶有需要才曝光，你先花廣告費補回陌生感",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-096",
+    "title": "SaaS 客戶一多，你就得全天候替產品站崗？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-097",
+    "title": "每次開會都選最安全的方案，難怪行銷點子愈做愈窄",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-098",
+    "title": "廣告開了，客戶還是不懂：你的產品定位根本沒說清",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-099",
+    "title": "新品類不是換招牌，是拆掉顧客的比價尺",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-100",
+    "title": "你忙著設計付費方案，讀者連免費都不想花時間",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-101",
+    "title": "新平台送你優惠，是怕你走，還是怕賣家不來？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-102",
+    "title": "你每天催人上架，正在把真正的供應者推遠",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-103",
+    "title": "滑 X 滑到忘了時間：推薦頁押注你的停留",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-104",
+    "title": "外送平台最想縮短的，是你兩次下單的距離",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-105",
+    "title": "只想刷兩分鐘，演算法是怎樣把你的睡前時間越拖越長？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-106",
+    "title": "每天清空收件匣，你回的是郵件，還是耗掉整天的認知頻寬？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-107",
+    "title": "你每天收藏的靈感，正在替你寫下「我是誰」",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-108",
+    "title": "跑完還在刷：Strava 怎樣用「比較」綁架你的注意力",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-109",
+    "title": "你選的是入口，演算法排的是你整晚的時間",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-110",
+    "title": "買賣雙方已經談妥，平台還憑甚麼收你的錢",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-111",
+    "title": "你每天報到的 Discord，憑甚麼要你一直付費？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-112",
+    "title": "你每天搜尋工作解法，品牌就在答案裏搶佔你的選擇",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-113",
+    "title": "首頁滑了半晚：串流平台早已篩過你的選擇",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-114",
+    "title": "串流月費不是買斷，你的時間還要繼續埋單",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-115",
+    "title": "動態總是那幾張臉，你的時間被互動紀錄牽著走",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-116",
+    "title": "你今晚選的遊戲，決定了你的頻道會死在哪個角落",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-117",
+    "title": "你把全隊工作塞進通訊軟體，當它轉圈時誰接住你",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-118",
+    "title": "配對成功，邀約卡關：交友 App 缺的是開口台階",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-119",
+    "title": "平台抽佣不是商家的私事，你的購物車也在埋單",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-120",
+    "title": "叫車折扣到手，為何埋單的還有你的時間？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-121",
+    "title": "為甚麼你每次打開首頁，都是那幾則舊貼文？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-122",
+    "title": "你在 Notion 整理待辦，其實是在替自己無薪加班",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-123",
+    "title": "Figma 愈改愈卡：元件裡的圖層正在拖慢你",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-124",
+    "title": "Uber 做外送，爭的不是晚餐，是你的下單習慣",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-125",
+    "title": "自拍加上兔耳朵，你的臉就成了即時座標圖",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-126",
+    "title": "發文沒人看，你的 LinkedIn 人脈到底加給誰？",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-127",
+    "title": "每次找資料都要重開五個地方，你的筆記正在拖慢工作",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-128",
+    "title": "檔案先搬進去：免費雲端如何走進團隊採購清單",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-129",
+    "title": "你選的不是 Slack，是同事已經開工的地方",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-130",
+    "title": "搜尋結果滿滿，買不到的代價是你白花的時間",
+    "section": "analysis",
+    "topic": "產品與軟件拆解",
+    "topicSlug": "product-teardown",
+    "tags": [
+      "軟件拆解",
+      "產品設計",
+      "使用者體驗"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-131",
+    "title": "孩子對着 AI 點頭，你就敢說他真的懂了？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-132",
+    "title": "每次用 AI 都重講品牌規則，你都在重做同一份交接",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-133",
+    "title": "讀完文件，找答案又重讀：讓問題直接對準資料",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-134",
+    "title": "AI 修順了你的文章，也磨平了你的鋒芒",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-135",
+    "title": "AI 幫你省下比較時間，買錯的帳單由你埋單",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-136",
+    "title": "AI 報告引用列滿一頁，你就敢交給老闆？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-137",
+    "title": "你每天切換 AI 視窗，正在倒貼工作時間",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-138",
+    "title": "答案有條有理：ChatGPT 的錯誤就這樣混過關",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-139",
+    "title": "提示詞不是越長越好，Midjourney 要的是你拍板",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-140",
+    "title": "AI 草稿看起來無懈可擊，你的加班從交出去開始",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-141",
+    "title": "查字只要幾秒，為甚麼一篇英文還是讀不完？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-142",
+    "title": "報告還沒寫完，你的注意力已被四個視窗拆散",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-143",
+    "title": "工作還在，報價先跌：AI 正把你的基本功變成標配",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-144",
+    "title": "開會前問 AI 要點子，只是把時間浪費得更精緻",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-145",
+    "title": "職稱還在，你最花時間的工作正被 AI 接手",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-146",
+    "title": "你每天照流程交差，老闆為甚麼還要付你人工？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-147",
+    "title": "每天滑過一篇文章，你都在替平台付出信任成本",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-148",
+    "title": "ChatGPT 寫得滴水不漏：你沒交代的事，它替你決定",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-149",
+    "title": "失業最怕的不是履歷差，是把亂投當努力",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-150",
+    "title": "AI 判你不合格，你花的時間誰來埋單",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "AI 工具",
+      "科技趨勢",
+      "AI Agent"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-151",
+    "title": "追劇卡在轉圈，工程師手上的服務地圖還能信嗎？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-152",
+    "title": "搜尋框補上的幾個字，正把你的問題帶往別人的答案",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-153",
+    "title": "動態牆卡在載入中：你的等待，從派送機制開始",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-154",
+    "title": "服務各自測過，不代表整條預訂走得通",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-155",
+    "title": "「已送達」亮著，你的工作還卡在等回覆",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-156",
+    "title": "你只想訂間房，憑什麼要陪別人的報表一起等？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-157",
+    "title": "每天滑探索頁，你的選擇早已被篩走一輪",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-158",
+    "title": "庫存秒秒更新：資料未到齊，數字已被當真",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-159",
+    "title": "快取命中率再高，也救不了一次錯誤更新",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-160",
+    "title": "訂房買體驗都在同一平台，對帳還要你逐筆拼圖",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-161",
+    "title": "改一個功能，為何先要等整個程式醒過來？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-162",
+    "title": "付款成功就放心關頁？你的訂單還有半程未走",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-163",
+    "title": "附近明明有車：定位慢一步，派單就跟現實脫節",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-164",
+    "title": "限流不是少接客，是別讓一次爆量拖垮全場",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-165",
+    "title": "付款畫面還在轉圈，再按一次就拿你的錢冒險",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-166",
+    "title": "名人發一則文，為何要讓你的通知一起塞車？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-167",
+    "title": "手機換電視，Netflix 推薦跟不上你的那一刻",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-168",
+    "title": "只滑幾段，流量先走：影片預載也在吃你的數據",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-169",
+    "title": "短網址面試，畫滿架構不如講清一次點擊",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-170",
+    "title": "資料庫分片了，報表還在轉圈：你的時間到底耗在等誰？",
+    "section": "note",
+    "topic": "系統架構",
+    "topicSlug": "system-architecture",
+    "tags": [
+      "系統架構",
+      "工程取捨",
+      "分散式與高併發"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-171",
+    "title": "品牌捨得花錢買廣告，為何還要付錢請你轉寄？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-172",
+    "title": "每天盯著讚好數，你的行銷預算還是在盲投",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-173",
+    "title": "網站文章發了沒人看：別只顧更新，先接上讀者人流",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-174",
+    "title": "留不住人的產品，廣告越成功，流失越快",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-175",
+    "title": "限量球鞋還沒到手，你先付了「怕錯過」的贖金",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-176",
+    "title": "為何你寧願買貴一點，也不敢選沒見過的品牌？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-177",
+    "title": "問卷上最愛的品牌，結帳時你連它都沒拿",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-178",
+    "title": "你在 Nike 挑鞋：會員制度正在養成你的購物習慣",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-179",
+    "title": "折扣買得到朋友發連結，買不到真心推薦",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-180",
+    "title": "廣告買的是版位，憑甚麼拿你的時間埋單",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-181",
+    "title": "文章寫得再漂亮，憑甚麼讓你拿預算照做？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-182",
+    "title": "退款前先截圖留證，你已在替品牌收拾爛攤子",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-183",
+    "title": "便利店裡那罐水：品牌先替你說出想當誰",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-184",
+    "title": "每天打卡不是學英文的目的，多一條出路才是",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-185",
+    "title": "原價劃掉那一刻，你開始替不必要的消費找理由",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-186",
+    "title": "為甚麼你才買完，品牌就急著叫你拉朋友？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-187",
+    "title": "買手機只比標價，你漏算了每天收拾麻煩的時間",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-188",
+    "title": "買支唇膏跑一趟：美妝購物最貴的從來不是價錢，而是試錯時間",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-189",
+    "title": "能量飲料賣的不是提神，是你想登場的樣子",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-190",
+    "title": "手指停在取消鍵前，你又為「怕失去」多付了一個月",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-191",
+    "title": "取消訂閱那一刻，你捨不得的是服務還是自己？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-192",
+    "title": "下單前只看「真心推薦」，你正在拿別人的需求結帳",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-193",
+    "title": "廣告一停，又要追客：你的預算沒有留下獲客資產",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-194",
+    "title": "品牌認錯不等於真誠，收錢後才見真面目",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-195",
+    "title": "IKEA 家具買得便宜，隱藏帳單是你的週末",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-196",
+    "title": "每天睡前補一課，你怕忘記單字還是連勝歸零？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-197",
+    "title": "買外套先看牌子，你的預算就開始由品牌決定",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-198",
+    "title": "原價十萬，六萬就划算：第一個數字先綁住判斷",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-199",
+    "title": "品牌故事不是說出來的，是出事後做出來的",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-200",
+    "title": "結帳那一下舒服，正在換走你下一次消費",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-201",
+    "title": "你睡著後播的白噪音，為何會毀掉 Spotify 對你的品味認知？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-202",
+    "title": "Netflix 為何砍掉有人追的劇？續訂先算觀眾值不值下一季成本",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-203",
+    "title": "抽走一成訂閱費，這家電子報平台真正賣給創作者的是別人的讀者入口",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-204",
+    "title": "Disney 一個角色收幾次錢？電影散場，樂園與授權才接著開工",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-205",
+    "title": "Nintendo 不跟你鬥畫質：它先讓不懂手把的人願意拿起來玩",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-206",
+    "title": "你只想做張邀請卡，Canva 早就把搜尋結果直接接上編輯畫布",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-207",
+    "title": "Costco 只留 4,000 個貨位：供應商為何甘願替自家品牌造出平價對手？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-208",
+    "title": "Uniqlo 一款衣服做上百萬件：你買的基本款，如何養得起面料實驗室？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-209",
+    "title": "Zara 寧願貨車半空也要開走：兩週上新背後，到底用高成本買下了甚麼？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-210",
+    "title": "Trader Joe's 八成貨品掛自己的名字：小店如何把買菜變成每週尋寶？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-211",
+    "title": "無印良品把 Logo 拿走，為何你反而一眼認得出它？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-212",
+    "title": "Aesop 每間店都不一樣，憑甚麼讓一瓶洗手液賣得這麼貴？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-213",
+    "title": "一條瑜伽褲憑甚麼賣過千元？Lululemon 先把你的教練變成品牌入口",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-214",
+    "title": "車庫品牌如何半小時賣出三萬英鎊？Gymshark 把健身網紅請到粉絲面前",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-215",
+    "title": "Patagonia 叫你別買外套，為何反而讓你願意掏更多錢？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-216",
+    "title": "Stanley 賣了百年保溫瓶：為什麼三位主婦比頂尖管理層更懂誰會天天用它？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-217",
+    "title": "LEGO 差點被自己的創意拖垮：先砍一半零件，再讓成人玩家參與設計",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-218",
+    "title": "Porsche 最暴利的武器不是引擎：那張選配清單，如何讓富豪心甘情願買兩次？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-219",
+    "title": "有錢也未必買到 Birkin：Hermès 如何把購買資格變成終極定價權",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-220",
+    "title": "手機先點，咖啡反而更慢：Starbucks 要重排的其實是三條隊伍",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-221",
+    "title": "戒指買了還要月月付：Oura 如何把昨晚的睡眠變成續訂理由",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-222",
+    "title": "換走一部 iPhone，為何要重建整套工作流？Apple 的留客成本藏在裝置之間",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-223",
+    "title": "五星評價還不夠：Airbnb 如何分三步讓房東敢交出家門鑰匙",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-224",
+    "title": "你在 Sephora 試妝，訂單卻留在手機：美妝巨頭如何把實體店拆解成數據抓手",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-225",
+    "title": "七行程式碼只是入口：Stripe 如何用文件拿下開發者的金流決策權？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-226",
+    "title": "演唱會散場還能兩分半上車：Uber 動態加價背後的殘酷控制學",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-227",
+    "title": "車已交付，生意才剛開始：Tesla 直銷與 OTA 如何改寫車廠的收入邏輯？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-228",
+    "title": "別人賣模板，Notion 長用戶：一套工具如何把創作者變成自己的分銷軍隊？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-229",
+    "title": "不用約時間，也不用誰先打電話：如何讓兩億人反覆走進同一間語音房？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-230",
+    "title": "老闆還沒簽呈，團隊已經用了一週：Slack 如何把「聊天紀錄」綁架成企業採購？",
+    "section": "analysis",
+    "topic": "品牌與消費",
+    "topicSlug": "brand-consumer",
+    "tags": [
+      "品牌拆解",
+      "品牌定位",
+      "消費心理"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-231",
+    "title": "前1000個用戶沒人等你投廣告：先把一個小圈子服務到願意帶朋友來",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-232",
+    "title": "B2B 前 10 個客戶的成交捷徑：別寄連結，坐下來替他完成第一次使用",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-233",
+    "title": "做完一星期功能，下一星期去賣：微型SaaS從10客到1000客的時間分配",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-234",
+    "title": "首 100 名用戶靠笨功夫：別把「發 50 篇 AI 文章」當成免費獲客公式",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-235",
+    "title": "每1000個訪客只換到3個付費客：PLG沒有低成本入口，免費方案只會燒死你",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-236",
+    "title": "貼文拿了六千多個讚，真正值錢的是那封新讀者立刻收到的示範信",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-237",
+    "title": "推出那天爆量，隔天又歸零：你把一次曝光錯當可重複的獲客渠道",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-238",
+    "title": "首 500 名付費訂戶怎樣來：先用 10 個月免費內容，證明你值得收每月 120 港元",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-239",
+    "title": "註冊不算數：翻開500個產品真實數據，如何抓出留得住人的「第一次核心動作」",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-240",
+    "title": "你的 Aha 指標只是在篩選好客戶：先跑留存對照，再做真正的啟動實驗",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-241",
+    "title": "每天把舊客留下多一點，四年DAU變4.5倍：Duolingo先修的竟然不是新客",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-242",
+    "title": "同樣是70%留存，可能很好也可能很差：先搞清楚你留住的是人還是錢",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-243",
+    "title": "客戶走了才寄折扣信，通常太遲：用七種介入方式找出真正的流失原因",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-244",
+    "title": "有100個註冊就開始買量？先看看六個月後，還有幾個人真的需要你",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-245",
+    "title": "免費方案讓用戶暴增4倍，生意卻差點死掉：為什麼加回「輸入信用卡」才是真正的增長？",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-246",
+    "title": "新功能做不停，舊功能卻沒人用：ARIA 把被忽略的使用率變成留客機會",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-247",
+    "title": "Landing Page首屏只有5秒：先讓客戶看懂結果，別讓設計替你賣玄學",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-248",
+    "title": "你寫「功能很強」，客戶只想知道省多少麻煩：我刪掉半頁贅字後的文案實測筆記",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-249",
+    "title": "Airbnb 刪掉大家愛看的內容，訂房量反而暴增：高轉化的核心，是先守住用戶的注意力",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-250",
+    "title": "試用轉付費15%算不算好？先查分母，別拿Freemium跟限時試用硬比",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-251",
+    "title": "等待名單放 3 個月，付費轉化跌破 10%：用戶的興趣從來不是永久庫存",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-252",
+    "title": "問客戶「你肯付多少錢」完全是問錯：精準定價研究，是逼他面對殘酷的真實選擇",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-253",
+    "title": "同一個產品換一句話才有人買：DoorDash停止賣科技，開始賣新增收入",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-254",
+    "title": "100個客戶只有6個真正愛你：定位不是改改Slogan，而是換掉你要贏的戰場",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-255",
+    "title": "產品做得不差，四個部門卻在對付不同競品：定位先從真實失單開始",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-256",
+    "title": "推薦獎金加倍，新增客卻沒動：Airbnb的裂變先算增量，再談豪送",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-257",
+    "title": "PLG 不是取消銷售：GitLab 的產品內「舉手名單」，轉化率比一般 MQL 高出 3 倍",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-258",
+    "title": "行銷一人也要寫Brief：用GACCS先講清楚，這篇內容要替誰解決哪一步",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-259",
+    "title": "不是送越貴越有效：把第一個推薦做容易，再把讀者帶到第 10 個",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-260",
+    "title": "首7天做出3個Demo還不夠：分享出去的那一步，才把Supademo轉化拉到26%",
+    "section": "analysis",
+    "topic": "行銷與增長",
+    "topicSlug": "marketing-growth",
+    "tags": [
+      "增長飛輪",
+      "行銷策略",
+      "留客策略"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-261",
+    "title": "先交證據表，再寫結論：把 ChatGPT Deep Research 問到可驗收的五步框架",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-262",
+    "title": "把 AI 犯過的錯存成檔案：用七份 Markdown 建立 ChatGPT 專案品管流程",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-263",
+    "title": "圖表畫好了，總數卻少了：ChatGPT 試算表分析到 Canvas 報告的逐步對帳教學",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-264",
+    "title": "通勤口述完別只拿廢話摘要：用 ChatGPT 語音留下有負責人、有期限的落地清單",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "ChatGPT",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-265",
+    "title": "整份財報丟進 Gemini，答案仍會走樣：百萬 Token 查財報、合約與程式碼的證據式問法",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-266",
+    "title": "客戶電郵收到後，怎樣一路做到追蹤表？Gemini 串接 Gmail、Docs、Drive、Sheets 的實戰流程",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-267",
+    "title": "你的資料大腦會偷偷補答案？NotebookLM 接 Gemini Gems，先設好「查不到就停」的規則",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-268",
+    "title": "整段會議丟給 Gemini，連手勢都可能被捏造：長影片與長音訊拆解的分段驗收法",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Gemini",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-269",
+    "title": "關掉 App 還在辦事：Muse 與聊天 AI 的本質差距，藏在後台執行循環",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-270",
+    "title": "Muse 記得你，卻未必讀到那條記憶：長期記憶設定與遺忘實測拆解",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-271",
+    "title": "別一口氣交出整個收件匣：用 25 封電郵，把 Muse 接成會辦事的助理",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-272",
+    "title": "接了 21 個服務，週額度突然歸零：打造 Muse 代理人最容易踩的 5 個深坑",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Muse",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-273",
+    "title": "CLAUDE.md 寫了三百行，Claude Code 還是犯同樣的錯？團隊規則要這樣寫才有用",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Claude Code",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-274",
+    "title": "舊專案不敢碰？我用 Claude Code 先寫 800 個測試，再動近六萬行遺留程式碼",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Claude Code",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-275",
+    "title": "多開三個 Claude Code，先別讓它們碰同一份檔案：MCP、Hooks 與並行開發的隔離實戰",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Claude Code",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-276",
+    "title": "Claude Code 一次做出三人分帳工具，上線前卻有五個檢查不能省：連上下文都要留後路",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Claude Code",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-277",
+    "title": "Manus 為甚麼能自己開工？拆開雲端沙盒，看清它在哪一步仍會失手",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-278",
+    "title": "兩小時、14 次指令做出全端網站：Manus 從市場研究到上線，怎樣避免只交漂亮空殼？",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-279",
+    "title": "別再把 AI 草稿逐篇貼進 Notion：用 Manus 與 MCP 建一條可審核的內容流水線",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-280",
+    "title": "Manus 跑了半天卻交出半成品？高複雜度任務的「可驗收 Brief」寫法",
+    "section": "note",
+    "topic": "AI 與科技",
+    "topicSlug": "ai-tech",
+    "tags": [
+      "Manus",
+      "AI 實測",
+      "AI 工具"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-281",
+    "title": "你說「我就是這種人」，其實是在替十年前的自己續約",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-282",
+    "title": "沒人批准你開始，你就一直把人生當成等派題的考試",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-283",
+    "title": "你學過那麼多東西，為甚麼它們從未在同一件作品裏相遇？",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-284",
+    "title": "課程看完第三遍，你仍不會做：因為你一直躲開真正的題目",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-285",
+    "title": "你以為自己想通了，只因為腦裏的說法從來不用互相對帳",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-286",
+    "title": "一開口就腦袋空白，你缺的不是臨場反應，而是幾個練熟的判斷",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-287",
+    "title": "你吃過的苦只剩故事，還沒有變成別人能用的解法",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-288",
+    "title": "每次有點起色就換方向，你親手切斷了努力的複利",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-289",
+    "title": "做少一點就罵自己沒用，你的進步每次都死在第二天",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-290",
+    "title": "你不肯停掉已經失效的計畫，只因為怕承認以前選錯",
+    "section": "article",
+    "topic": "心理與習慣",
+    "topicSlug": "psychology-habits",
+    "tags": [
+      "行為心理",
+      "習慣系統",
+      "個人成長"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-291",
+    "title": "Costco 敢把商品賣得這麼便宜，因為你每年都會再買一次入場券",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-292",
+    "title": "你還沒喝到咖啡，Starbucks 已經拿你的儲值金周轉了",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-293",
+    "title": "Prime 年費交了之後，你開始先逛 Amazon，再決定自己需要甚麼",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-294",
+    "title": "花滿近八千港元才升上 Rouge，Sephora 刪掉的卻是你被重視的證據",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-295",
+    "title": "航空公司最想你刷的，其實不是登機證",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-296",
+    "title": "讀者付費後七天沒人理他，你的內容庫再大也留不住人",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-297",
+    "title": "年費打七折，你買到十二個月，品牌買到少十一場續訂考試",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-298",
+    "title": "會員想少付一點，你卻只給取消鍵：把暫停與降級放對位置才留得住",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-299",
+    "title": "同樣還差八次消費，先送兩格的集點卡，為何更容易被集滿？",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "slug": "htb-300",
+    "title": "客人一年只買一次，你再會發點數，也不能把床墊變成月月補貨",
+    "section": "analysis",
+    "topic": "會員系統",
+    "topicSlug": "membership-systems",
+    "tags": [
+      "會員系統",
+      "忠誠度設計"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-09",
+    "scheduledOrder": 0,
+    "updatedAt": "2026-12-09"
+  }
+]
